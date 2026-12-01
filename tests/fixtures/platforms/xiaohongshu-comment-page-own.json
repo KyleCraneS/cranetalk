@@ -1,0 +1,38 @@
+{
+ "data": {
+  "comments": [
+   {
+    "sub_comments": [],
+    "sub_comment_has_more": false,
+    "status": 0,
+    "ip_location": "某地",
+    "invalid": false,
+    "like_count": "0",
+    "sub_comment_count": "0",
+    "id": "c1",
+    "content": "评论内容3",
+    "create_time": 1794967373000,
+    "sub_comment_cursor": "",
+    "note_id": "n1",
+    "at_users": [],
+    "liked": false,
+    "user_info": {
+     "user_id": "u1",
+     "nickname": "用户2",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "show_tags": []
+   }
+  ],
+  "cursor": "c1",
+  "has_more": false,
+  "time": 1794970168358,
+  "xsec_token": "tok2",
+  "user_id": "owner"
+ },
+ "code": 0,
+ "success": true,
+ "msg": "成功"
+}

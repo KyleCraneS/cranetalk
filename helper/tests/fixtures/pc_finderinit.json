@@ -1,0 +1,48 @@
+{
+  "_note": "脱敏样例：字段结构取自 2026-11-12 真机探查（电脑微信 4.1.13，probe-20261112-214040.jsonl），用户名、昵称、文字、编号全部换成假的；省略了与小助手无关的大段字段。",
+  "cgi": "pc_finderinit",
+  "cgi_cmdid": 5831,
+  "page": "/web/pages/home",
+  "req": {
+    "finder_basereq": {
+      "scene": 140,
+      "ctx_info": {
+        "context_id": "00000000-0000-4000-8000-000000000001_1794441600000000001",
+        "client_report_buff": "fake_report_buff_0001"
+      }
+    }
+  },
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": 0, "ErrMsg": {"String": ""}},
+    "myacct": [
+      {
+        "username": "v2_fake_self@finder",
+        "nickname": "测试自己",
+        "head_url": "fake_head_url",
+        "signature": "",
+        "follow_flag": 1,
+        "spam_status": 0,
+        "status": "0"
+      }
+    ],
+    "continue_flag": 1,
+    "userver_for_h5": 12,
+    "finder_username_list": ["v2_fake_self@finder", "v2_fake_selfalias@finder"],
+    "wx_username_for_h5": "fake_wx_username",
+    "retry_delay_second": 600,
+    "main_finder_username": "v2_fake_self@finder",
+    "contacts": [
+      {
+        "contact": {
+          "username": "v2_fake_self@finder",
+          "nickname": "测试自己",
+          "head_url": "fake_head_url",
+          "signature": ""
+        }
+      }
+    ],
+    "last_buffer": "fake_init_last_buffer"
+  }
+}

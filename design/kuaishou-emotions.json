@@ -1,0 +1,1451 @@
+{
+ "source": "cp.kuaishou.com 评论管理页自己发的 /rest/wd/pc/emotion/package/list（要登录才能取）",
+ "captured": "2026-11-18",
+ "emotions": [
+  {
+   "name": "南瓜灯",
+   "code": "[南瓜灯]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkzMzQwMzE3MTcwdGhpcmRfcGFydHlfczMzMjY5NzM0NTQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "捣蛋糖",
+   "code": "[捣蛋糖]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkzMzQwNjIzMzY5dGhpcmRfcGFydHlfczMzMjY5NzQ1ODgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "收起",
+   "code": "[收起]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3MTg0MTQydGhpcmRfcGFydHlfczMzMTkyOTk4NzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "伤感",
+   "code": "[伤感]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3MjM1OTA3dGhpcmRfcGFydHlfczMzMTkzMDAwMDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "的",
+   "code": "[的]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NDEwNjcwdGhpcmRfcGFydHlfczMzMTkzMDA0NTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "眼神",
+   "code": "[眼神]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3Mjc5ODM1dGhpcmRfcGFydHlfczMzMTkzMDAxMTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "大水",
+   "code": "[大水]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NDc1MjQydGhpcmRfcGFydHlfczMzMTkzMDA2MTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "忘情面",
+   "code": "[忘情面]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NTE5OTgzdGhpcmRfcGFydHlfczMzMTkzMDA3MzEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "烧心",
+   "code": "[烧心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NTUwOTg3dGhpcmRfcGFydHlfczMzMTkzMDA4MzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "不烧心",
+   "code": "[不烧心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NTgxNjc3dGhpcmRfcGFydHlfczMzMTkzMDA5MzMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[捂脸]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc2MDIxMjAydGhpcmRfcGFydHlfczEyOTY3NDc0NTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[龇牙]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1OTc4MTQ0dGhpcmRfcGFydHlfczEyOTY3NDY4ODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[大哭]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMDI4OTQwdGhpcmRfcGFydHlfczEyOTY2OTYwMzMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[赞]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMTUzNDQ5dGhpcmRfcGFydHlfczEyOTY2NTI4ODEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[奸笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc2MDU5ODE2dGhpcmRfcGFydHlfczEyOTY3NDgwNTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[微笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1ODQwMDczdGhpcmRfcGFydHlfczEyOTY3NDUyNTQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[生气]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NjEwNDg5dGhpcmRfcGFydHlfczEyOTY3NDI0MTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[笑哭]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxNTU0NzgxdGhpcmRfcGFydHlfczEyOTY2OTk5NzEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "憨笑哪吒",
+   "code": "[憨笑哪吒]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987854553third_party_s2196589872.png"
+  },
+  {
+   "name": "",
+   "code": "[色]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMjMxNzcwdGhpcmRfcGFydHlfczEyOTY3MDQ4NDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[爱心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY1ODc2MDk0dGhpcmRfcGFydHlfczEyOTY2Njc4NTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[玫瑰]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMTQyNjM1dGhpcmRfcGFydHlfczEyOTY2NTY2MTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "柴犬",
+   "code": "[柴犬]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNTYyMzY2dGhpcmRfcGFydHlfczEyOTY2NTA1MDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "尊嘟假嘟",
+   "code": "[尊嘟假嘟]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3MDU1NDUwdGhpcmRfcGFydHlfczIwNDA2NDIzMzYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "做不完",
+   "code": "[做不完]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4MDYxMjQydGhpcmRfcGFydHlfczIwNDA2NTEzNDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[哼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1OTM1OTE3dGhpcmRfcGFydHlfczEyOTY3NDY0MDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[哦]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1704775888472third_party_s1296745888.png"
+  },
+  {
+   "name": "猪猪",
+   "code": "[猪猪]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987372828third_party_s2196586784.png"
+  },
+  {
+   "name": "略略略",
+   "code": "[略略略]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE2NzQyMjc0dGhpcmRfcGFydHlfczIwNDA2Mzk1MDgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "裂开",
+   "code": "[裂开]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg4OTUxMzI1dGhpcmRfcGFydHlfczEyOTY4NDU0MTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "翻白眼",
+   "code": "[翻白眼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MDM3MTEydGhpcmRfcGFydHlfczEyOTY4NDYwMjYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[666]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzNDQ3NTA1dGhpcmRfcGFydHlfczEyOTY2NTc0ODkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[落泪]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NjU3OTA5dGhpcmRfcGFydHlfczEyOTY2ODE5MDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "难过至极",
+   "code": "[难过至极]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MDc4OTgwdGhpcmRfcGFydHlfczEyOTY4NDYyMzYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "流鼻血",
+   "code": "[流鼻血]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MzMwMTgzdGhpcmRfcGFydHlfczEyOTY2ODAwMzcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[惊恐]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwNjUwNjY0dGhpcmRfcGFydHlfczEyOTY2OTM3ODEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[亲亲]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwNDUzNDM5dGhpcmRfcGFydHlfczEyOTY2OTI2MjQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[哭笑]",
+   "code": "[哭笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzAyNjc4NzA3dGhpcmRfcGFydHlfczEyOTU5NzIzNjYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[调皮]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1Nzk4NjQwdGhpcmRfcGFydHlfczEyOTY3NDQ2OTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[难过]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NTYwNTQzdGhpcmRfcGFydHlfczEyOTY3NDE4MDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[抱抱]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2NDc0NTk2dGhpcmRfcGFydHlfczEyOTY2NzA1MzYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "都市丽人",
+   "code": "[都市丽人]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987435002third_party_s2196587138.png"
+  },
+  {
+   "name": "",
+   "code": "[呕吐]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMTE4OTc5dGhpcmRfcGFydHlfczEyOTY3MDM4MTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[疑问]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NjYwMzQydGhpcmRfcGFydHlfczEyOTY3NDI5OTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[偷笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NzA2NjcydGhpcmRfcGFydHlfczEyOTY2ODI0MjgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[汗]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMTc3MzEwdGhpcmRfcGFydHlfczEyOTY3MDQyODMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[火]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzNTA0MzU5dGhpcmRfcGFydHlfczEyOTY2NTc2NTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[呆住]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NzU1Njc1dGhpcmRfcGFydHlfczEyOTY3NDQxOTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[比心]",
+   "code": "[比心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxODEwMjI4dGhpcmRfcGFydHlfczEyOTY2NTEzNzUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "发呆",
+   "code": "[发呆]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg4MDI1NDQwdGhpcmRfcGFydHlfczEyOTY4MzkyMTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吹口哨",
+   "code": "[吹口哨]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3NDIyMjE0dGhpcmRfcGFydHlfczIwNDA2NDUzMTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "上吊",
+   "code": "[上吊]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3OTM1MjIzdGhpcmRfcGFydHlfczEyOTY4Mzg3NDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "强颜欢笑",
+   "code": "[强颜欢笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg4OTk3MzA2dGhpcmRfcGFydHlfczEyOTY4NDU4MTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "祈祷",
+   "code": "[祈祷]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyOTE4MjczdGhpcmRfcGFydHlfczEyOTY2NTU3NjUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[心心]",
+   "code": "[心心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMzQ2Mjc2dGhpcmRfcGFydHlfczEyOTY3MDU3NjMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "摸鱼",
+   "code": "[摸鱼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MjE3MzUydGhpcmRfcGFydHlfczEyOTY4NDc0MTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[委屈]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxNDUwNjk0dGhpcmRfcGFydHlfczEyOTY2OTkwNzAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "困死了",
+   "code": "[困死了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4MzMyOTE5dGhpcmRfcGFydHlfczIwNDA2NTM5MzcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "拽姐",
+   "code": "[拽姐]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987507586third_party_s2196587552.png"
+  },
+  {
+   "name": "早啊",
+   "code": "[早啊]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807954343third_party_s2303385597.png"
+  },
+  {
+   "name": "做作业",
+   "code": "[做作业]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3OTM4NzIxdGhpcmRfcGFydHlfczIwNDA2NTAyODYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[挑逗]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NjAwNDU3dGhpcmRfcGFydHlfczEyOTY2ODE1MjkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "我看行",
+   "code": "[我看行]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5MTUzNzQ4dGhpcmRfcGFydHlfczIwNDA2NjMyNjMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[头盔]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxNjU0NTI0dGhpcmRfcGFydHlfczEyOTY3MDA2MTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[爱你]",
+   "code": "[爱你]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2ODE1MzE0dGhpcmRfcGFydHlfczEyOTY2NzE4NTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[羞涩]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMjg5NzkwdGhpcmRfcGFydHlfczEyOTY3MDUzMjQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[大便]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMjg5Njc3dGhpcmRfcGFydHlfczEyOTY2NTcxMTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "装傻",
+   "code": "[装傻]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2OTQ1MDk0dGhpcmRfcGFydHlfczEyOTY2NzI3MTQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "贴贴",
+   "code": "[贴贴]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3MzE2OTkwdGhpcmRfcGFydHlfczIwNDA2NDQ0NjQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "心碎",
+   "code": "[心碎]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807633655third_party_s2303384590.png"
+  },
+  {
+   "name": "出去丸",
+   "code": "[出去丸]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4MjEyNjY2dGhpcmRfcGFydHlfczIwNDA2NTI2MjkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "憨笑",
+   "code": "[憨笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MDU0MjIzdGhpcmRfcGFydHlfczEyOTY2Nzg1MDAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "辣眼睛",
+   "code": "[辣眼睛]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5NDQzMjgzdGhpcmRfcGFydHlfczEyOTY4NDg4MjIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "元气满满",
+   "code": "[元气满满]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3NjA2NDM2dGhpcmRfcGFydHlfczEyOTY4MzY5MDgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "亲吻",
+   "code": "[亲吻]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987756059third_party_s2196589125.png"
+  },
+  {
+   "name": "奸笑哪吒",
+   "code": "[奸笑哪吒]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740988116511third_party_s2196591389.png"
+  },
+  {
+   "name": "[网红猫]",
+   "code": "[网红猫]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMzA3MjYydGhpcmRfcGFydHlfczEyOTY2NDk0ODcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "ok",
+   "code": "[ok]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5OTk5MDgzdGhpcmRfcGFydHlfczEyOTY4NTI2NDgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "红脸哪吒",
+   "code": "[红脸哪吒]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987993065third_party_s2196590824.png"
+  },
+  {
+   "name": "熬夜",
+   "code": "[熬夜]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg2ODUzNTkydGhpcmRfcGFydHlfczEyOTY4MzE5NDgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[愉快]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxNDk4MzEydGhpcmRfcGFydHlfczEyOTY2OTkzODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "让人头大",
+   "code": "[让人头大]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4ODc0NzI4dGhpcmRfcGFydHlfczIwNDA2NjAwNDMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "你好呀",
+   "code": "[你好呀]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE2MzIwNTYydGhpcmRfcGFydHlfczIwNDA2MzY0MDEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[雾霾]",
+   "code": "[雾霾]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2NTk0NTkxdGhpcmRfcGFydHlfczEyOTY2NzA5ODgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[可怜]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5ODQ5NzEydGhpcmRfcGFydHlfczEyOTY2ODkyODEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "错了",
+   "code": "[错了]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807534266third_party_s2303384411.png"
+  },
+  {
+   "name": "",
+   "code": "[抠鼻]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5ODAyNjM4dGhpcmRfcGFydHlfczEyOTY2ODkwMTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "进度0",
+   "code": "[进度0]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5Nzk3NDA0dGhpcmRfcGFydHlfczIwNDA2NzI5NDAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[撇嘴]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NTE3NDg2dGhpcmRfcGFydHlfczEyOTY3NDEzODAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[猪头]",
+   "code": "[猪头]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwOTUyNTM2dGhpcmRfcGFydHlfczEyOTY2NDgzMDkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[囧]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5NjI2MzI1dGhpcmRfcGFydHlfczEyOTY2ODc4NjMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吃瓜",
+   "code": "[吃瓜]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MjIwNzIxdGhpcmRfcGFydHlfczEyOTY2Nzk1ODEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[猪蹄]",
+   "code": "[猪蹄]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNzcxMzA0dGhpcmRfcGFydHlfczEyOTY2NDgwNTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "抱拳",
+   "code": "[抱拳]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzkwMTEzMjIxdGhpcmRfcGFydHlfczEyOTY4NTM0NDMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "怒言",
+   "code": "[怒言]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3ODkwMDIxdGhpcmRfcGFydHlfczEyOTY2Nzc2NzgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[福字]",
+   "code": "[福字]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNTIxOTA2dGhpcmRfcGFydHlfczEyOTY2NTQzOTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "求求了",
+   "code": "[求求了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5Mjg5NTgwdGhpcmRfcGFydHlfczEyOTY4NDc5NTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[惊讶]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NDQ1NjY2dGhpcmRfcGFydHlfczEyOTY3NDA0MjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "对不起",
+   "code": "[对不起]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4Nzc1MjkzdGhpcmRfcGFydHlfczIwNDA2NTkwMzUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "扎心",
+   "code": "[扎心]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMzkxOTIxdGhpcmRfcGFydHlfczEyOTY2NTczNDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[优秀]",
+   "code": "[优秀]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzU5NjYwMTM3dGhpcmRfcGFydHlfczEyOTY2NDUzMDEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[不说]",
+   "code": "[不说]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMDE0Njc4dGhpcmRfcGFydHlfczEyOTY2NDg2MjMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "菜刀",
+   "code": "[菜刀]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyODE5MTczdGhpcmRfcGFydHlfczEyOTY2NTU1MjIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "对号",
+   "code": "[对号]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzMDU1NjQ5dGhpcmRfcGFydHlfczEyOTY4MDc0NDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[平底锅]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5Njg3NTQydGhpcmRfcGFydHlfczEyOTY2ODgyNzAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "旋转",
+   "code": "[旋转]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MTE3NTYwdGhpcmRfcGFydHlfczEyOTY2Nzg3ODMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[钱]",
+   "code": "[钱]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMzE2MzgwdGhpcmRfcGFydHlfczEyOTY2NTMzMTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "出魂儿",
+   "code": "[出魂儿]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NDQxMTMwdGhpcmRfcGFydHlfczEyOTY2NzUyODYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "黑脸问",
+   "code": "[黑脸问]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MTY4NzkxdGhpcmRfcGFydHlfczEyOTY2NzkyMzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "恋爱柴",
+   "code": "[恋爱柴]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987162025third_party_s2196585617.png"
+  },
+  {
+   "name": "",
+   "code": "[冷汗]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwMzk1MDI4dGhpcmRfcGFydHlfczEyOTY2OTIyMzEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[不看]",
+   "code": "[不看]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMTM2ODY1dGhpcmRfcGFydHlfczEyOTY2NDkwNjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "进度99",
+   "code": "[进度99]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5OTY4NjQydGhpcmRfcGFydHlfczIwNDA2NzUzMDAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "emo",
+   "code": "[emo]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg2OTQzNzc0dGhpcmRfcGFydHlfczEyOTY4MzI0NTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[不听]",
+   "code": "[不听]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMDc0ODMxdGhpcmRfcGFydHlfczEyOTY2NDg4MDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "有八卦",
+   "code": "[有八卦]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3MTkzNTEzdGhpcmRfcGFydHlfczIwNDA2NDM1OTMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[红脸蛋]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwNTkxMTUwdGhpcmRfcGFydHlfczEyOTY2OTM0OTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "哼唧哪吒",
+   "code": "[哼唧哪吒]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987911391third_party_s2196590207.png"
+  },
+  {
+   "name": "ILoveU",
+   "code": "[ILoveU]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTIwMDYyODIydGhpcmRfcGFydHlfczIwNDA2NzY0ODcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "天啊",
+   "code": "[天啊]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3MjcxMzM1dGhpcmRfcGFydHlfczEyOTY2NzQyMzkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "偷瞄",
+   "code": "[偷瞄]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MjcwMjQ5dGhpcmRfcGFydHlfczEyOTY2Nzk4MjcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "上号",
+   "code": "[上号]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4NTU5OTk4dGhpcmRfcGFydHlfczIwNDA2NTY4MjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[白眼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMzQ2MTM1dGhpcmRfcGFydHlfczEyOTY2OTg2NjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "单身哈",
+   "code": "[单身哈]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740986851261third_party_s2196583735.png"
+  },
+  {
+   "name": "[摸头]",
+   "code": "[摸头]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2NjU3Mzk1dGhpcmRfcGFydHlfczEyOTY2NzExOTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[晕]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwMDM4MDcydGhpcmRfcGFydHlfczEyOTY2OTAzMzYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吐彩虹",
+   "code": "[吐彩虹]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3OTk0Njc0dGhpcmRfcGFydHlfczEyOTY2NzgzMjcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[鼓掌]",
+   "code": "[欢迎]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMDQ4MzQzdGhpcmRfcGFydHlfczEyOTY2NTI1MDQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "尴尬",
+   "code": "[尴尬]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NTA2NTY5dGhpcmRfcGFydHlfczEyOTY2NzU1MjgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "先睡了",
+   "code": "[先睡了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg2OTEwMzM2dGhpcmRfcGFydHlfczEyOTY4MzIyMDkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "美滋滋",
+   "code": "[美滋滋]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MTMzMTc2dGhpcmRfcGFydHlfczEyOTY4NDY3MTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "握手",
+   "code": "[握手]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzkwMDQ2NTUydGhpcmRfcGFydHlfczEyOTY4NTI4NTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[骷髅]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4ODg0MDYxdGhpcmRfcGFydHlfczEyOTY2ODM0NTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[快哭了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5MzQ3MTA4dGhpcmRfcGFydHlfczEyOTY2ODYyODQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "发财",
+   "code": "[发财]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987685309third_party_s2196588652.png"
+  },
+  {
+   "name": "",
+   "code": "[鄙视]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMzk1NDU3dGhpcmRfcGFydHlfczEyOTY2OTg4OTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[星星眼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzc1NzA1MjgzdGhpcmRfcGFydHlfczEyOTY3NDM1OTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "想吃",
+   "code": "[想吃]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NjY3ODQ5dGhpcmRfcGFydHlfczEyOTY2NzY0NDkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "正能量",
+   "code": "[正能量]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTIwMTYxMzg0dGhpcmRfcGFydHlfczIwNDA2NzgyNzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "打call",
+   "code": "[打call]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5MjQ3MTE3dGhpcmRfcGFydHlfczIwNDA2NjQ2NjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[坏笑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5OTA2MTU3dGhpcmRfcGFydHlfczEyOTY2ODk1MTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "稍等",
+   "code": "[稍等]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5MDE3NDAwdGhpcmRfcGFydHlfczIwNDA2NjE3MjkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吓",
+   "code": "[吓]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3OTgxOTU3dGhpcmRfcGFydHlfczEyOTY4MzkwMjgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吐血",
+   "code": "[吐血]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NTY3OTExdGhpcmRfcGFydHlfczEyOTY2NzU4NzgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[再见]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5NzQyNjI2dGhpcmRfcGFydHlfczEyOTY2ODg3MDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "一起嗨皮",
+   "code": "[一起嗨皮]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3ODE1NjE0dGhpcmRfcGFydHlfczEyOTY4MzgxNDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "皱眉",
+   "code": "[皱眉]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3MDA1ODU1dGhpcmRfcGFydHlfczEyOTY2NzI5NDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "石化",
+   "code": "[石化]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3MjIxNzc2dGhpcmRfcGFydHlfczEyOTY2NzQwMTMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[礼花]",
+   "code": "[礼花]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2MDYwNTU0dGhpcmRfcGFydHlfczEyOTY2Njg3MTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[抓狂]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5NTA3Mjg5dGhpcmRfcGFydHlfczEyOTY2ODczMDMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "道歉",
+   "code": "[道歉]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807457818third_party_s2303384247.png"
+  },
+  {
+   "name": "度假",
+   "code": "[度假]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745808084599third_party_s2303386266.png"
+  },
+  {
+   "name": "跪下",
+   "code": "[跪下]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyODY3ODk5dGhpcmRfcGFydHlfczEyOTY2NTU2NjcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[爆炸]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMzQyNzEwdGhpcmRfcGFydHlfczEyOTY2NTcyNjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "花开富贵",
+   "code": "[花开富贵]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987620546third_party_s2196588378.png"
+  },
+  {
+   "name": "[灯笼]",
+   "code": "[灯笼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNTgzMDAwdGhpcmRfcGFydHlfczEyOTY2NTQ3MzMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "敬礼",
+   "code": "[敬礼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MjU2MDA5dGhpcmRfcGFydHlfczEyOTY4NDc2ODkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "你好",
+   "code": "[你好]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807807931third_party_s2303385130.png"
+  },
+  {
+   "name": "",
+   "code": "[老司机]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcyMDQ4ODQ0dGhpcmRfcGFydHlfczEyOTY3MDMyMTYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[哈欠]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMTMxMDU1dGhpcmRfcGFydHlfczEyOTY2OTY5NzcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "好运来",
+   "code": "[好运来]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3Mjc5MTg2dGhpcmRfcGFydHlfczEyOTY4MzQ3NjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "熬夜工作",
+   "code": "[熬夜工作]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3NzYxNzg5dGhpcmRfcGFydHlfczEyOTY4Mzc3OTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "拜托",
+   "code": "[拜托]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3ODM4NTM1dGhpcmRfcGFydHlfczEyOTY2NzczNjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "叉号",
+   "code": "[叉号]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgyOTkxNzY2dGhpcmRfcGFydHlfczEyOTY4MDcxNDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "放假啦",
+   "code": "[放假啦]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4NDU1NjQxdGhpcmRfcGFydHlfczIwNDA2NTU0NTYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[肌肉]",
+   "code": "[肌肉]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNzUxNDcydGhpcmRfcGFydHlfczEyOTY2NTEwOTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[猪鼻子]",
+   "code": "[猪鼻子]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwODg0Mjk3dGhpcmRfcGFydHlfczEyOTY2NDgxODgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "祈福",
+   "code": "[祈福]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807695509third_party_s2303384706.png"
+  },
+  {
+   "name": "疲惫",
+   "code": "[疲惫]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg4OTA0NzM2dGhpcmRfcGFydHlfczEyOTY4NDUxNzUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "擦鼻涕",
+   "code": "[擦鼻涕]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3OTQwOTI4dGhpcmRfcGFydHlfczEyOTY2Nzc4NDEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[我爱你]",
+   "code": "[我爱你]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxODY0OTc4dGhpcmRfcGFydHlfczEyOTY2NTE1NDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "花谢了",
+   "code": "[花谢了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMDk0NTY4dGhpcmRfcGFydHlfczEyOTY2NTYzOTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "大鼻孔",
+   "code": "[大鼻孔]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3Mzg4OTkxdGhpcmRfcGFydHlfczEyOTY2NzQ5NDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "难受",
+   "code": "[难受]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3OTAxOTUydGhpcmRfcGFydHlfczEyOTY4Mzg2MDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "红包",
+   "code": "[红包]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNjMwODc2dGhpcmRfcGFydHlfczEyOTY2NTQ5NTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "酸了",
+   "code": "[酸了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNjI1MTcxdGhpcmRfcGFydHlfczEyOTY2NTA2NzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "拽妹儿",
+   "code": "[拽妹儿]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1740987561123third_party_s2196587994.png"
+  },
+  {
+   "name": "忙疯了",
+   "code": "[忙疯了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE4Njg5MTUwdGhpcmRfcGFydHlfczIwNDA2NTgzOTMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "放轻松",
+   "code": "[放轻松]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg1MTAzNzQwdGhpcmRfcGFydHlfczEyOTY4MjA4NjUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[蛋糕]",
+   "code": "[蛋糕]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNDA1NzYzdGhpcmRfcGFydHlfczEyOTY2NDcyNTAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[嘘]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5NDQyNDA3dGhpcmRfcGFydHlfczEyOTY2ODY4MjkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "赢麻了",
+   "code": "[赢麻了]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MzM3MTc2dGhpcmRfcGFydHlfczEyOTY4NDgyMDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[骂你]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMDc5NzI4dGhpcmRfcGFydHlfczEyOTY2OTY0NDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "香草蛋糕",
+   "code": "[香草蛋糕]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzODc5NDM4dGhpcmRfcGFydHlfczEyOTY4MTMyNzcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[老铁]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2MDA0NTQ4dGhpcmRfcGFydHlfczEyOTY2Njg1NDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "嘣",
+   "code": "[嘣]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3MzMxNDExdGhpcmRfcGFydHlfczEyOTY2NzQ2MTYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[困]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NTUwNDY3dGhpcmRfcGFydHlfczEyOTY2ODEyNTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[涂指甲]",
+   "code": "[涂指甲]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNjgyNzU5dGhpcmRfcGFydHlfczEyOTY2NTA4NzYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "打电话",
+   "code": "[打电话]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3NzE3NzU2dGhpcmRfcGFydHlfczEyOTY4Mzc2MjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "绝",
+   "code": "[绝]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1741164142241third_party_s2198744315.png"
+  },
+  {
+   "name": "马上安排",
+   "code": "[马上安排]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MTc3ODY3dGhpcmRfcGFydHlfczEyOTY4NDcwODcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[酷]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxNjAzMTM5dGhpcmRfcGFydHlfczEyOTY3MDAyNjMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[右哼哼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NDQ4NDkzdGhpcmRfcGFydHlfczEyOTY2ODA2ODgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[狗]",
+   "code": "[狗]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMzcxMDk0dGhpcmRfcGFydHlfczEyOTY2NDk3MjYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "已阅",
+   "code": "[已阅]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzIyOTE0MTc1MzQzdGhpcmRfcGFydHlfczE3NDc5NzYxMTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[双鸡]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY1OTQzNDMwdGhpcmRfcGFydHlfczEyOTY2NjgzMzcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "学习",
+   "code": "[学习]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg3NjczOTE4dGhpcmRfcGFydHlfczEyOTY4MzczNzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "暴汗",
+   "code": "[暴汗]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NzI4ODYxdGhpcmRfcGFydHlfczEyOTY2NzY3MjkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "晚上好",
+   "code": "[晚上好]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807892031third_party_s2303385422.png"
+  },
+  {
+   "name": "[元宝]",
+   "code": "[元宝]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMzcwNTQxdGhpcmRfcGFydHlfczEyOTY2NTM1NTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[闭嘴]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwNzA5NDUxdGhpcmRfcGFydHlfczEyOTY2OTQxMjgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[跳舞]",
+   "code": "[跳舞]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNTgyODg4dGhpcmRfcGFydHlfczEyOTY2NDc3NTYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[打招呼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMTAwMTk1dGhpcmRfcGFydHlfczEyOTY2NTI2NjEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "加1",
+   "code": "[加1]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgyOTMwMzY2dGhpcmRfcGFydHlfczEyOTY4MDY3NDQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "我在",
+   "code": "[我在]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745807752755third_party_s2303384862.png"
+  },
+  {
+   "name": "进度50",
+   "code": "[进度50]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE5ODkxMjc0dGhpcmRfcGFydHlfczIwNDA2NzQzMzUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[龙]",
+   "code": "[龙]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNDI3NDA3dGhpcmRfcGFydHlfczEyOTY2NDk5NTQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "期待",
+   "code": "[期待]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2NTM3MzE2dGhpcmRfcGFydHlfczEyOTY2NzA3NzkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[皇冠]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY1ODExMTAwdGhpcmRfcGFydHlfczEyOTY2Njc0NzAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "卷",
+   "code": "[卷]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg2ODEzODEzdGhpcmRfcGFydHlfczEyOTY4MzE2NjcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[大哥]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY5NTY4MDM5dGhpcmRfcGFydHlfczEyOTY2ODc1NTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[庆祝]",
+   "code": "[庆祝]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcwOTcyOTY4dGhpcmRfcGFydHlfczEyOTY2OTU2ODYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[鼓掌]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMTg0MzYzdGhpcmRfcGFydHlfczEyOTY2OTczNTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[网红]",
+   "code": "[网红]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzU5NzY2NTgzdGhpcmRfcGFydHlfczEyOTY2NDU1NTMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "干杯",
+   "code": "[干杯]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyOTc2NTQ5dGhpcmRfcGFydHlfczEyOTY2NTYwNzMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[烟花]",
+   "code": "[烟花]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNDI1NzA3dGhpcmRfcGFydHlfczEyOTY2NTM4NDUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[戴口罩]",
+   "code": "[戴口罩]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzA0MTA3NDMwdGhpcmRfcGFydHlfczEyOTU5ODQzODkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[减1]",
+   "code": "[减1]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzIwNjY1NzY2dGhpcmRfcGFydHlfczEyOTY0MDkyNjYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "拍一拍",
+   "code": "[拍一拍]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Njk5MjUyMzI3dGhpcmRfcGFydHlfczEyOTU5NDg4NTkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[安排]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMjk0NTUydGhpcmRfcGFydHlfczEyOTY2OTgxODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[气球]",
+   "code": "[气球]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMjY1NTEwdGhpcmRfcGFydHlfczEyOTY2NTMxNzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "打脸",
+   "code": "[打脸]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NjE3MDU2dGhpcmRfcGFydHlfczEyOTY2NzYyMDgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[左哼哼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4MzkyNDgydGhpcmRfcGFydHlfczEyOTY2ODAzMzIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "狗粮",
+   "code": "[狗粮]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyMjExOTU4dGhpcmRfcGFydHlfczEyOTY2NTMwMDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[化妆]",
+   "code": "[化妆]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY2ODg5OTA1dGhpcmRfcGFydHlfczEyOTY2NzI1MzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "思考",
+   "code": "[思考]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg0MDE3MDY4dGhpcmRfcGFydHlfczEyOTY4MTM5NzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[点点关注]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzcxMjM2OTQwdGhpcmRfcGFydHlfczEyOTY2OTc3OTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[发]",
+   "code": "[发]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNjg5MjY3dGhpcmRfcGFydHlfczEyOTY2NTUxNDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "劳动节",
+   "code": "[劳动节]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1745808158981third_party_s2303386496.png"
+  },
+  {
+   "name": "元旦快乐",
+   "code": "[元旦快乐]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3NjIzMzQydGhpcmRfcGFydHlfczIwNDA2NDcxNDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[鞭炮]",
+   "code": "[鞭炮]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNDc0NjE2dGhpcmRfcGFydHlfczEyOTY2NTQwNjQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[右拳]",
+   "code": "[右拳]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxOTIwMjgzdGhpcmRfcGFydHlfczEyOTY2NTE4ODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "yes",
+   "code": "[yes]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzMTQ5NjE2dGhpcmRfcGFydHlfczEyOTY4MDgzODUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "遥遥领先",
+   "code": "[遥遥领先]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg5MzgyNTc4dGhpcmRfcGFydHlfczEyOTY4NDg0NDcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[板砖]",
+   "code": "[板砖]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMDM5NzIwdGhpcmRfcGFydHlfczEyOTY2NTYxNjUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[点赞]",
+   "code": "[点赞]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzAxNzczNzQ1dGhpcmRfcGFydHlfczEyOTU5NjUzODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "稳",
+   "code": "[稳]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgwNzQyNjQ1dGhpcmRfcGFydHlfczEyOTY3OTQwMjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "充满干劲",
+   "code": "[充满干劲]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg1MDU2NzQydGhpcmRfcGFydHlfczEyOTY4MjA0MDYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[羊驼]",
+   "code": "[羊驼]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNzExMDM3dGhpcmRfcGFydHlfczEyOTY2NDc5NjUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "健身",
+   "code": "[健身]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzOTY4MjY5dGhpcmRfcGFydHlfczEyOTY4MTM3NjAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "听音乐",
+   "code": "[听音乐]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg2OTg0OTUxdGhpcmRfcGFydHlfczEyOTY4MzI2ODUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "加油",
+   "code": "[加油]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY3NzgwNjExdGhpcmRfcGFydHlfczEyOTY2NzcwNTcucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[左拳]",
+   "code": "[左拳]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxOTc4MDkzdGhpcmRfcGFydHlfczEyOTY2NTIxNDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "收到",
+   "code": "[收到]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgyODAwMDUzdGhpcmRfcGFydHlfczEyOTY4MDU0NzgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "莫吉托",
+   "code": "[莫吉托]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzODE2ODUydGhpcmRfcGFydHlfczEyOTY4MTI5ODkucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[口红]",
+   "code": "[口红]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNDcyNDk0dGhpcmRfcGFydHlfczEyOTY2NDc0MDMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[水枪]",
+   "code": "[水枪]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwMjU0ODczdGhpcmRfcGFydHlfczEyOTY2NDY3ODAucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "no",
+   "code": "[no]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzMDk2MjAzdGhpcmRfcGFydHlfczEyOTY4MDc3NDQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "新年快乐",
+   "code": "[新年快乐]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTE3ODI1MDAxdGhpcmRfcGFydHlfczIwNDA2NDkwODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[老鼠]",
+   "code": "[老鼠]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMTg5MzMxdGhpcmRfcGFydHlfczEyOTY2NDkxNTYucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[摄像机]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYzMjQxNTg5dGhpcmRfcGFydHlfczEyOTY2NTY5OTgucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[空投]",
+   "code": "[空投]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwMTkzOTg2dGhpcmRfcGFydHlfczEyOTY2NDY1NzUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "早上好",
+   "code": "[早上好]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzkwMTY3MzQ0dGhpcmRfcGFydHlfczEyOTY4NTM5MjIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[猫]",
+   "code": "[猫]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxMjQ1ODI3dGhpcmRfcGFydHlfczEyOTY2NDkzNzMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "",
+   "code": "[睡觉]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzY4NDk0MjY4dGhpcmRfcGFydHlfczEyOTY2ODEwMzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[八倍镜]",
+   "code": "[八倍镜]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzU5ODg5Nzg1dGhpcmRfcGFydHlfczEyOTY2NDYwNjUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "胡思乱想",
+   "code": "[胡思乱想]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzkwNjU3MjI5dGhpcmRfcGFydHlfczEyOTY4NTg1NDIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[狮子]",
+   "code": "[狮子]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYxNTAyNzIwdGhpcmRfcGFydHlfczEyOTY2NTAxNDMucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[必胜]",
+   "code": "[必胜]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzU5NTQyMDM0dGhpcmRfcGFydHlfczEyOTY2NDQ5NDEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "南",
+   "code": "[南]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYyNzYxMjM0dGhpcmRfcGFydHlfczEyOTY2NTUzNjIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "get",
+   "code": "[get]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzM1MTIwMzM4NDQydGhpcmRfcGFydHlfczIwNDA2ODIxODIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吃饭",
+   "code": "[吃饭]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzNzY4MTY5dGhpcmRfcGFydHlfczEyOTY4MTI4MDEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[手柄]",
+   "code": "[手柄]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwMDkxNDUydGhpcmRfcGFydHlfczEyOTY2NDYzNzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[坑]",
+   "code": "[坑]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzU5OTg1Nzg3dGhpcmRfcGFydHlfczEyOTY2NDYyMTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[麦克风]",
+   "code": "[麦克风]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzYwNjQ3MjE4dGhpcmRfcGFydHlfczEyOTY2NDc4NTIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "湿巾",
+   "code": "[湿巾]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzgzNzIxMzk2dGhpcmRfcGFydHlfczEyOTY4MTI1MDQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "疯狂工作",
+   "code": "[疯狂工作]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0Nzg0MDYzODEzdGhpcmRfcGFydHlfczEyOTY4MTQyMzQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "[勤洗手]",
+   "code": "[勤洗手]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzA0NzAzMjU5MjM4dGhpcmRfcGFydHlfczEyOTU5NzcwODQucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "继续",
+   "code": "[继续]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3MzE2MTgzdGhpcmRfcGFydHlfczMzMTkzMDAyMTUucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "吃月饼",
+   "code": "[吃月饼]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145530818third_party_s3284549580.png"
+  },
+  {
+   "name": "花灯",
+   "code": "[花灯]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145572811third_party_s3284549681.png"
+  },
+  {
+   "name": "国旗",
+   "code": "[国旗]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145608009third_party_s3284549767.png"
+  },
+  {
+   "name": "国旗敬礼",
+   "code": "[国旗敬礼]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145696660third_party_s3284549978.png"
+  },
+  {
+   "name": "拼豆微笑",
+   "code": "[拼豆微笑]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145732209third_party_s3284550061.png"
+  },
+  {
+   "name": "方脸",
+   "code": "[方脸]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145824179third_party_s3284550302.png"
+  },
+  {
+   "name": "长蛋挞上",
+   "code": "[长蛋挞上]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145868155third_party_s3284550433.png"
+  },
+  {
+   "name": "做我",
+   "code": "[做我]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3MzU2MzU3dGhpcmRfcGFydHlfczMzMTkzMDAzMTEucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "超长蛋挞",
+   "code": "[超长蛋挞]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145906611third_party_s3284550570.png"
+  },
+  {
+   "name": "长蛋挞下",
+   "code": "[长蛋挞下]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145945451third_party_s3284550659.png"
+  },
+  {
+   "name": "鹅头",
+   "code": "[鹅头]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790145979745third_party_s3284550745.png"
+  },
+  {
+   "name": "长鹅",
+   "code": "[长鹅]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146017134third_party_s3284550860.png"
+  },
+  {
+   "name": "人",
+   "code": "[人]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3NDM5NDc1dGhpcmRfcGFydHlfczMzMTkzMDA1MjIucG5nEIfN1y8.webp"
+  },
+  {
+   "name": "鹅身",
+   "code": "[鹅身]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146050887third_party_s3284550932.png"
+  },
+  {
+   "name": "冰",
+   "code": "[冰]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146078827third_party_s3284551015.png"
+  },
+  {
+   "name": "冰冰",
+   "code": "[冰冰]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146107717third_party_s3284551117.png"
+  },
+  {
+   "name": "冰冰冰",
+   "code": "[冰冰冰]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146137653third_party_s3284551230.png"
+  },
+  {
+   "name": "呆毛",
+   "code": "[呆毛]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146177566third_party_s3284551356.png"
+  },
+  {
+   "name": "拽呆毛",
+   "code": "[拽呆毛]",
+   "url": "https://hw2.a.kwimgs.com/bs2/emotion/1790146208326third_party_s3284551441.png"
+  },
+  {
+   "name": "混",
+   "code": "[混]",
+   "url": "https://p23-plat.wskwai.com/kimg/bs2/emotion/CigxNzkyNTY3MzgwODY0dGhpcmRfcGFydHlfczMzMTkzMDAzNzUucG5nEIfN1y8.webp"
+  }
+ ]
+}

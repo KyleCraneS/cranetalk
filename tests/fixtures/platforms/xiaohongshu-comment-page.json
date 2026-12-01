@@ -1,0 +1,382 @@
+{
+ "code": 0,
+ "success": true,
+ "msg": "成功",
+ "data": {
+  "user_id": "owner",
+  "comments": [
+   {
+    "note_id": "n2",
+    "at_users": [],
+    "user_info": {
+     "user_id": "u2",
+     "nickname": "用户3",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "ip_location": "某地",
+    "sub_comment_count": "1",
+    "invalid": false,
+    "status": 4,
+    "liked": false,
+    "sub_comments": [
+     {
+      "content": "评论内容6",
+      "at_users": [],
+      "show_tags": [
+       "is_author"
+      ],
+      "ip_location": "某地",
+      "invalid": false,
+      "id": "s1",
+      "note_id": "n2",
+      "status": 0,
+      "liked": false,
+      "like_count": "0",
+      "user_info": {
+       "nickname": "用户4",
+       "image": "https://example.invalid/x.jpg",
+       "ai_agent": false,
+       "xsec_token": "tok2",
+       "user_id": "u3"
+      },
+      "create_time": 1792935375000,
+      "target_comment": {
+       "id": "c2",
+       "user_info": {
+        "image": "https://example.invalid/x.jpg",
+        "ai_agent": false,
+        "xsec_token": "tok2",
+        "user_id": "u2",
+        "nickname": "用户3"
+       }
+      }
+     }
+    ],
+    "sub_comment_cursor": "s1",
+    "sub_comment_has_more": false,
+    "id": "c2",
+    "content": "评论内容8",
+    "like_count": "2",
+    "show_tags": [
+     "user_top"
+    ],
+    "create_time": 1792932502000
+   },
+   {
+    "id": "c3",
+    "at_users": [],
+    "user_info": {
+     "user_id": "u4",
+     "nickname": "用户5",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "sub_comment_count": "2",
+    "liked": false,
+    "like_count": "18",
+    "create_time": 1793027231000,
+    "ip_location": "某地",
+    "sub_comment_has_more": true,
+    "status": 0,
+    "sub_comments": [
+     {
+      "create_time": 1793031524000,
+      "ip_location": "某地",
+      "target_comment": {
+       "id": "c3",
+       "user_info": {
+        "user_id": "u4",
+        "nickname": "用户5",
+        "image": "https://example.invalid/x.jpg",
+        "ai_agent": false,
+        "xsec_token": "tok2"
+       }
+      },
+      "status": 0,
+      "liked": false,
+      "user_info": {
+       "ai_agent": false,
+       "xsec_token": "tok2",
+       "user_id": "u5",
+       "nickname": "用户6",
+       "image": "https://example.invalid/x.jpg"
+      },
+      "show_tags": [],
+      "invalid": false,
+      "id": "s2",
+      "note_id": "n2",
+      "content": "评论内容11",
+      "at_users": [],
+      "like_count": "11"
+     }
+    ],
+    "sub_comment_cursor": "s2",
+    "invalid": false,
+    "note_id": "n2",
+    "content": "评论内容12",
+    "show_tags": []
+   },
+   {
+    "at_users": [],
+    "liked": false,
+    "show_tags": [],
+    "create_time": 1793060953000,
+    "sub_comment_cursor": "s3",
+    "note_id": "n2",
+    "user_info": {
+     "user_id": "u6",
+     "nickname": "用户7",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "ip_location": "某地",
+    "sub_comment_count": "2",
+    "sub_comments": [
+     {
+      "show_tags": [],
+      "create_time": 1794631849000,
+      "ip_location": "某地",
+      "target_comment": {
+       "id": "c4",
+       "user_info": {
+        "user_id": "u6",
+        "nickname": "用户7",
+        "image": "https://example.invalid/x.jpg",
+        "ai_agent": false,
+        "xsec_token": "tok2"
+       }
+      },
+      "invalid": false,
+      "content": "评论内容14",
+      "at_users": [],
+      "liked": false,
+      "like_count": "0",
+      "user_info": {
+       "nickname": "用户8",
+       "image": "https://example.invalid/x.jpg",
+       "ai_agent": false,
+       "xsec_token": "tok2",
+       "user_id": "u7"
+      },
+      "id": "s3",
+      "note_id": "n2",
+      "status": 0
+     }
+    ],
+    "sub_comment_has_more": true,
+    "id": "c4",
+    "invalid": false,
+    "like_count": "2",
+    "status": 0,
+    "content": "评论内容16"
+   },
+   {
+    "liked": false,
+    "user_info": {
+     "user_id": "u8",
+     "nickname": "用户9",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "ip_location": "某地",
+    "sub_comment_count": "1",
+    "create_time": 1793268056000,
+    "sub_comment_cursor": "s4",
+    "sub_comment_has_more": false,
+    "sub_comments": [
+     {
+      "note_id": "n2",
+      "status": 0,
+      "content": "评论内容18",
+      "liked": false,
+      "user_info": {
+       "user_id": "u9",
+       "nickname": "用户10",
+       "image": "https://example.invalid/x.jpg",
+       "ai_agent": false,
+       "xsec_token": "tok2"
+      },
+      "show_tags": [],
+      "create_time": 1794103908000,
+      "target_comment": {
+       "id": "c5",
+       "user_info": {
+        "image": "https://example.invalid/x.jpg",
+        "ai_agent": false,
+        "xsec_token": "tok2",
+        "user_id": "u8",
+        "nickname": "用户9"
+       }
+      },
+      "id": "s4",
+      "at_users": [],
+      "like_count": "0",
+      "ip_location": "某地",
+      "invalid": false
+     }
+    ],
+    "status": 0,
+    "content": "评论内容20",
+    "at_users": [],
+    "invalid": false,
+    "id": "c5",
+    "like_count": "2",
+    "show_tags": [],
+    "note_id": "n2"
+   },
+   {
+    "content": "评论内容21",
+    "create_time": 1794730527000,
+    "ip_location": "某地",
+    "sub_comment_has_more": false,
+    "status": 0,
+    "at_users": [],
+    "show_tags": [],
+    "sub_comment_cursor": "",
+    "id": "c6",
+    "note_id": "n2",
+    "liked": false,
+    "user_info": {
+     "xsec_token": "tok2",
+     "user_id": "u10",
+     "nickname": "用户11",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false
+    },
+    "sub_comment_count": "0",
+    "invalid": false,
+    "like_count": "0",
+    "sub_comments": []
+   },
+   {
+    "id": "c7",
+    "liked": false,
+    "ip_location": "某地",
+    "sub_comment_count": "0",
+    "sub_comments": [],
+    "note_id": "n2",
+    "status": 0,
+    "at_users": [],
+    "like_count": "0",
+    "user_info": {
+     "user_id": "u11",
+     "nickname": "用户12",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "sub_comment_has_more": false,
+    "content": "评论内容24",
+    "sub_comment_cursor": "",
+    "invalid": false,
+    "show_tags": [],
+    "create_time": 1794574025000
+   },
+   {
+    "sub_comments": [],
+    "note_id": "n2",
+    "status": 0,
+    "ip_location": "某地",
+    "invalid": false,
+    "sub_comment_cursor": "",
+    "id": "c8",
+    "content": "评论内容25",
+    "at_users": [],
+    "like_count": "0",
+    "user_info": {
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2",
+     "user_id": "u12",
+     "nickname": "用户13"
+    },
+    "sub_comment_has_more": false,
+    "liked": false,
+    "show_tags": [],
+    "create_time": 1794643729000,
+    "sub_comment_count": "0"
+   },
+   {
+    "sub_comment_cursor": "",
+    "show_tags": [],
+    "create_time": 1794231445000,
+    "ip_location": "某地",
+    "content": "评论内容27",
+    "at_users": [],
+    "liked": false,
+    "sub_comment_count": "0",
+    "sub_comment_has_more": false,
+    "invalid": false,
+    "id": "c9",
+    "note_id": "n2",
+    "status": 0,
+    "like_count": "0",
+    "user_info": {
+     "user_id": "u13",
+     "nickname": "用户14",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2"
+    },
+    "sub_comments": []
+   },
+   {
+    "id": "c10",
+    "note_id": "n2",
+    "liked": false,
+    "show_tags": [],
+    "ip_location": "某地",
+    "sub_comments": [],
+    "status": 0,
+    "content": "评论内容29",
+    "at_users": [],
+    "like_count": "0",
+    "sub_comment_count": "0",
+    "invalid": false,
+    "create_time": 1794312669000,
+    "sub_comment_cursor": "",
+    "user_info": {
+     "nickname": "用户15",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2",
+     "user_id": "u14"
+    },
+    "sub_comment_has_more": false
+   },
+   {
+    "show_tags": [],
+    "create_time": 1794317919000,
+    "sub_comments": [],
+    "sub_comment_cursor": "",
+    "sub_comment_has_more": false,
+    "note_id": "n2",
+    "at_users": [],
+    "user_info": {
+     "nickname": "用户16",
+     "image": "https://example.invalid/x.jpg",
+     "ai_agent": false,
+     "xsec_token": "tok2",
+     "user_id": "u15"
+    },
+    "sub_comment_count": "0",
+    "id": "c11",
+    "liked": false,
+    "like_count": "0",
+    "ip_location": "某地",
+    "invalid": false,
+    "status": 0,
+    "content": "评论内容32"
+   }
+  ],
+  "cursor": "c11",
+  "has_more": true,
+  "time": 1794970199568,
+  "xsec_token": "tok2"
+ }
+}

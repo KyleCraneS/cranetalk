@@ -1,0 +1,51 @@
+{
+ "result": 0,
+ "success": true,
+ "code": 0,
+ "data": {
+  "userId": "owner",
+  "userName": "用户1",
+  "userAvatar": "https://example.invalid/x.jpg",
+  "userDesc": "笔记标题1",
+  "redId": "x",
+  "role": "creator",
+  "permissions": [
+   "creatorCollege",
+   "creatorWiki",
+   "noteInspiration",
+   "skillHub",
+   "redApp",
+   "creatorHome",
+   "creatorData",
+   "USER_GROUP",
+   "creatorActivityCenter",
+   "ORIGINAL_STATEMENT",
+   "AI_CHAPTER"
+  ],
+  "zone": "x",
+  "phone": "x",
+  "relatedUserId": null,
+  "relatedUserName": null,
+  "realNameVerified": false,
+  "realNameVerifyLink": "x",
+  "skillhubInfo": {
+   "realNameVerified": false,
+   "realNameVerifyUrl": "xhsdiscover://account/realName/atomization?businessCode=sns_skillhub"
+  },
+  "redAppInfo": {
+   "realNameVerified": false,
+   "realNameVerifyUrl": "xhsdiscover://account/realName/atomization?businessCode=sns_vibe_app"
+  },
+  "longAudioConfig": {
+   "audioMinSeconds": 600,
+   "audioFileMaxSize": 1024.0,
+   "audioMaxSeconds": 7200,
+   "hasAudio": true,
+   "summaryMaxDurationSeconds": 10800,
+   "needRealName": false
+  },
+  "cocreate": null,
+  "advertiseBlockConfig": null,
+  "kolCoOrder": false
+ }
+}

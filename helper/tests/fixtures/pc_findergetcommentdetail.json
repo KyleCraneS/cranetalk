@@ -1,0 +1,59 @@
+{
+  "_note": "脱敏样例：字段结构取自 2026-11-12 真机探查（视频详情 /web/pages/feed，need_object=1、pull_scene=8）。注意返回的 object_nonce_id 可能和请求里的不同（真机上请求 85 位、返回 30 位），发评论要用返回的这一份。用户名、昵称、文字、编号全部是假的。2026-11-13 真机核对：请求里的 finder_username 是看视频的人自己，不是博主。",
+  "cgi": "pc_findergetcommentdetail",
+  "cgi_cmdid": 5259,
+  "page": "/web/pages/feed",
+  "req": {
+    "direction": 2,
+    "finder_basereq": {
+      "ctx_info": {"context_id": "00000000-0000-4000-8000-000000000003"},
+      "expt_flag": 1,
+      "request_id": "1794441600000000003",
+      "scene": 140,
+      "userver_for_h5": 12
+    },
+    "finder_username": "v2_fake_self@finder",
+    "identity_scene": 2,
+    "need_object": 1,
+    "object_nonce_id": "fake_nonce_0002",
+    "objectid": "14000000000000000002",
+    "platform_scene": 2,
+    "pull_scene": 8,
+    "scene": 140
+  },
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": 0, "ErrMsg": {"String": ""}},
+    "comment_info": [
+      {
+        "username": "v2_fake_user1@finder",
+        "nickname": "测试用户",
+        "content": "测试评论一",
+        "comment_id": "15000000000000000001",
+        "reply_comment_id": "0",
+        "delete_flag": 0,
+        "level_two_comment": [],
+        "createtime": "1794440000",
+        "like_count": 0,
+        "expand_comment_count": 0
+      }
+    ],
+    "object": {
+      "id": "14000000000000000002",
+      "nickname": "测试博主",
+      "username": "v2_fake_blogger@finder",
+      "object_desc": {"description": "测试视频描述一", "media_type": 4, "media": []},
+      "createtime": 1794438000,
+      "like_count": 12,
+      "comment_count": 3,
+      "object_nonce_id": "fake_fresh_nonce_0002",
+      "object_status": 0,
+      "session_buffer": "fake_fresh_session_buffer_0002",
+      "permission_flag": 0
+    },
+    "comment_count": 3,
+    "last_buffer": "fake_detail_last_buffer",
+    "down_continue_flag": 0
+  }
+}

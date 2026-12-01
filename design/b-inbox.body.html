@@ -1,0 +1,300 @@
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 3.5V17A2.5 2.5 0 0 1 4 14.5z"/><path d="M8.5 9h7M8.5 12.2h4"/></symbol>
+<symbol id="i-lead" viewBox="0 0 24 24"><circle cx="10" cy="8.5" r="3.5"/><path d="M3.5 19.5c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M18.5 5v5M16 7.5h5"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M10.5 9.5v5l4.2-2.5z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4H19v13H6.5A1.5 1.5 0 0 0 5 18.5z"/><path d="M5 18.5A1.5 1.5 0 0 0 6.5 20H19"/><path d="M9 8.5h6M9 11.5h4"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4 4.5V8h3.5"/><path d="M12 8v4.2l2.8 1.6"/></symbol>
+<symbol id="i-sync" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 0 1-13.3 4.8"/><path d="M4.5 12a7.5 7.5 0 0 1 13.3-4.8"/><path d="M18 3.5v4h-4M6 20.5v-4h4"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.2"/></symbol>
+<symbol id="i-playo" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.8"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M20.5 3.5 10.8 13.2"/><path d="M20.5 3.5 14 20.5l-3.2-7.3L3.5 10z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3.5l1.9 5.1 5.1 1.9-5.1 1.9L11 17.5l-1.9-5.1L4 10.5l5.1-1.9z"/><path d="M18.5 15.5v4M16.5 17.5h4"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.8v5"/><circle cx="12" cy="16" r=".7" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 12.6V5.5A1.5 1.5 0 0 1 5.5 4h7.1a1.5 1.5 0 0 1 1 .4l6 6a1.5 1.5 0 0 1 0 2.2l-7 7a1.5 1.5 0 0 1-2.2 0l-6-6a1.5 1.5 0 0 1-.4-1z"/><circle cx="8.5" cy="8.5" r="1.2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+<symbol id="i-reply" viewBox="0 0 24 24"><path d="M5 5v6a3 3 0 0 0 3 3h10.5"/><path d="M14.5 10l4 4-4 4"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3.5 5.5 13.5H11l-1 7 7.5-10H12z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></symbol>
+<symbol id="i-chev-up" viewBox="0 0 24 24"><path d="M7 14l5-5 5 5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c.7-3.4 3.4-5.5 7-5.5s6.3 2.1 7 5.5"/></symbol>
+</defs>
+</svg>
+
+<div class="app">
+
+<!-- ======== 侧栏 ======== -->
+<aside class="side">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path class="bm-b" d="M3.5 6.5A3.5 3.5 0 0 1 7 3h10a3.5 3.5 0 0 1 3.5 3.5v7A3.5 3.5 0 0 1 17 17h-5.2l-4.6 3.8V17H7a3.5 3.5 0 0 1-3.5-3.5z"/><path class="bm-c" d="M8.2 10.2l2.6 2.6 5-5.2"/></svg>
+    </span>
+    <div><div class="brand-name">视频号评论助手</div><div class="brand-sub">本机运行</div></div>
+  </div>
+
+  <nav class="nav" aria-label="主导航">
+    <div class="nav-g">工作台</div>
+    <ul>
+      <li><a href="b-overview.html"><span class="nav-ic t-jade"><svg class="ic"><use href="#i-grid"/></svg></span>总览</a></li>
+      <li><a href="b-inbox.html" aria-current="page"><span class="nav-ic"><svg class="ic"><use href="#i-chat"/></svg></span>评论<span class="badge b-amber" aria-label="5 条待处理">5</span></a></li>
+      <li><a href="#"><span class="nav-ic t-violet"><svg class="ic"><use href="#i-lead"/></svg></span>线索<span class="badge b-violet" aria-label="7 条新线索">7</span></a></li>
+    </ul>
+    <div class="nav-g">内容</div>
+    <ul>
+      <li><a href="#"><span class="nav-ic t-sky"><svg class="ic"><use href="#i-video"/></svg></span>作品</a></li>
+      <li><a href="#"><span class="nav-ic t-amber"><svg class="ic"><use href="#i-book"/></svg></span>话术</a></li>
+    </ul>
+    <div class="nav-g">系统</div>
+    <ul>
+      <li><a href="#"><span class="nav-ic t-slate"><svg class="ic"><use href="#i-sliders"/></svg></span>设置</a></li>
+      <li><a href="#"><span class="nav-ic t-slate"><svg class="ic"><use href="#i-history"/></svg></span>记录</a></li>
+    </ul>
+  </nav>
+
+  <div class="acct">
+    <div class="acct-top">
+      <span class="acct-av" aria-hidden="true">理</span>
+      <div><div class="acct-k">账号</div><div class="acct-n">理财小课堂</div></div>
+    </div>
+    <div class="acct-meta">
+      <span class="ok"><svg class="ic"><use href="#i-check"/></svg>登录有效</span>
+      <span><span class="num">2</span> 分钟前同步</span>
+    </div>
+  </div>
+</aside>
+
+<!-- ======== 主区 ======== -->
+<main class="main">
+  <header class="top">
+    <div class="top-t">
+      <h1>评论</h1>
+      <p>粉丝在你视频下的留言，和助手准备怎么回</p>
+    </div>
+    <div class="top-ctl">
+      <div class="seg" role="radiogroup" aria-label="回复方式">
+        <button type="button" role="radio" aria-checked="false">我确认后发</button>
+        <button type="button" role="radio" aria-checked="true"><svg class="ic"><use href="#i-clock"/></svg>延迟 <span class="num">10</span> 分钟自动发</button>
+        <button type="button" role="radio" aria-checked="false">全自动</button>
+      </div>
+      <button type="button" class="btn"><svg class="ic"><use href="#i-pause"/></svg>暂停自动发送</button>
+      <button type="button" class="btn btn--tint"><svg class="ic"><use href="#i-sync"/></svg>立即同步</button>
+      <button type="button" class="icon-btn theme" id="theme" aria-label="切换浅色 / 深色">
+        <svg class="ic i-moon"><use href="#i-moon"/></svg><svg class="ic i-sun"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="panes">
+
+    <!-- A 列表 -->
+    <section class="pane list" aria-label="评论列表">
+      <div class="tabs" role="tablist" aria-label="按状态筛选">
+        <button type="button" class="tab" role="tab" aria-selected="false">待处理 <b class="n-amber">5</b></button>
+        <button type="button" class="tab" role="tab" aria-selected="false">等待发送 <b class="n-sky">5</b></button>
+        <button type="button" class="tab" role="tab" aria-selected="false">已回复 <b class="n-jade">239</b></button>
+        <button type="button" class="tab" role="tab" aria-selected="false">线索 <b class="n-violet">7</b></button>
+        <button type="button" class="tab" role="tab" aria-selected="false">已忽略</button>
+        <button type="button" class="tab" role="tab" aria-selected="true">全部</button>
+      </div>
+      <div class="list-tools">
+        <label class="search"><svg class="ic"><use href="#i-search"/></svg><input type="search" placeholder="搜昵称或评论内容" aria-label="搜索评论"></label>
+        <button type="button" class="btn btn--tint" title="把等待发送的回复现在全部发出"><svg class="ic"><use href="#i-send"/></svg>全部发送</button>
+      </div>
+      <ul class="rows">
+        <li><a class="row is-sel" href="#" aria-current="true">
+          <span class="av av-rose" aria-hidden="true">阿</span>
+          <span class="row-b">
+            <span class="row-1"><b>阿美</b><time class="num">20:45</time><span class="pill p-wait"><svg class="ic"><use href="#i-clock"/></svg>等待发送</span></span>
+            <span class="row-2">哈哈哈太真实了</span>
+            <span class="row-3"><svg class="ic"><use href="#i-reply"/></svg><span class="row-r">哈哈是嘛，看来大家都懂那种感觉</span><span class="row-x x-wait"><span class="num">03:12</span> 后发</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-sky" aria-hidden="true">路</span>
+          <span class="row-b">
+            <span class="row-1"><b>路人甲</b><time class="num">20:41</time><span class="pill p-wait"><svg class="ic"><use href="#i-clock"/></svg>等待发送</span></span>
+            <span class="row-2">更新太慢了，催更</span>
+            <span class="row-3"><svg class="ic"><use href="#i-reply"/></svg><span class="row-r">收到催更啦，下一期已经在剪了</span><span class="row-x x-wait"><span class="num">07:00</span> 后发</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-amber" aria-hidden="true">小</span>
+          <span class="row-b">
+            <span class="row-1"><b>小王</b><time class="num">20:38</time><span class="pill p-human"><svg class="ic"><use href="#i-alert"/></svg>需人工</span></span>
+            <span class="row-2">讲得很清楚，定投多久比较合适？</span>
+            <span class="row-3"><span class="row-r">等你来回复</span><span class="row-x x-human">AI 没有把握</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-violet" aria-hidden="true">陈</span>
+          <span class="row-b">
+            <span class="row-1"><b>陈先生</b><time class="num">20:31</time><span class="pill p-human"><svg class="ic"><use href="#i-alert"/></svg>需人工</span></span>
+            <span class="row-2">想了解合作，电话 <span class="num">139****1234</span></span>
+            <span class="row-3"><span class="row-r">等你来回复</span><span class="pill p-lead"><svg class="ic"><use href="#i-lead"/></svg>线索</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-jade" aria-hidden="true">L</span>
+          <span class="row-b">
+            <span class="row-1"><b>Lily</b><time class="num">20:36</time><span class="pill p-ok"><svg class="ic"><use href="#i-check"/></svg>已回复</span></span>
+            <span class="row-2">学到了，感谢分享</span>
+            <span class="row-3"><svg class="ic"><use href="#i-reply"/></svg><span class="row-r">不客气呀，希望能帮到你</span><span class="row-x x-src">自动</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-coral" aria-hidden="true">老</span>
+          <span class="row-b">
+            <span class="row-1"><b>老周</b><time class="num">20:22</time><span class="pill p-ok"><svg class="ic"><use href="#i-check"/></svg>已回复</span></span>
+            <span class="row-2">这个多少钱可以开始呀</span>
+            <span class="row-3"><svg class="ic"><use href="#i-reply"/></svg><span class="row-r">一百块就能开始，具体看主页置顶</span><span class="row-x x-src">规则</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-slate" aria-hidden="true">大</span>
+          <span class="row-b">
+            <span class="row-1"><b>大刘</b><time class="num">20:15</time><span class="pill p-human"><svg class="ic"><use href="#i-alert"/></svg>需人工</span></span>
+            <span class="row-2">背景音乐是什么歌</span>
+            <span class="row-3"><span class="row-r">等你来回复</span></span>
+          </span>
+        </a></li>
+        <li><a class="row" href="#">
+          <span class="av av-sky" aria-hidden="true">小</span>
+          <span class="row-b">
+            <span class="row-1"><b>小鱼</b><time class="num">20:09</time><span class="pill p-wait"><svg class="ic"><use href="#i-clock"/></svg>等待发送</span></span>
+            <span class="row-2">第一次刷到，关注了</span>
+            <span class="row-3"><svg class="ic"><use href="#i-reply"/></svg><span class="row-r">谢谢关注，不会让你白关注的</span><span class="row-x x-wait"><span class="num">21:00</span> 后发</span></span>
+          </span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- B 对话 -->
+    <section class="pane conv" aria-label="阿美的评论">
+      <header class="conv-h">
+        <span class="th" aria-hidden="true"><svg class="ic"><use href="#i-playo"/></svg></span>
+        <div>
+          <h2 class="conv-t">三分钟看懂基金定投</h2>
+          <p class="conv-m"><span><span class="num">2026-11-08</span> 发布</span><span><span class="num">12,840</span> 次播放</span></p>
+        </div>
+        <div class="conv-nav">
+          <button type="button" class="icon-btn icon-btn--sm" aria-label="上一条评论"><svg class="ic"><use href="#i-chev-up"/></svg></button>
+          <button type="button" class="icon-btn icon-btn--sm" aria-label="下一条评论"><svg class="ic"><use href="#i-chev"/></svg></button>
+        </div>
+      </header>
+
+      <div class="conv-in">
+        <div class="thread">
+          <span class="day">今天</span>
+          <article class="msg">
+            <span class="av av--lg av-rose" aria-hidden="true">阿</span>
+            <div>
+              <div class="msg-h"><b>阿美</b><time class="num">20:45</time><span>评论了这条视频</span></div>
+              <p class="bubble">哈哈哈太真实了</p>
+            </div>
+          </article>
+          <article class="msg msg--sub">
+            <span class="av av--sm av-jade" aria-hidden="true">小</span>
+            <div>
+              <div class="msg-h"><b>小陈</b><time class="num">20:46</time><span>另一位粉丝的回复</span></div>
+              <p class="bubble">同感</p>
+            </div>
+          </article>
+          <p class="sys"><svg class="ic"><use href="#i-spark"/></svg>AI 已经拟好回复，放在下面等你过目</p>
+        </div>
+
+        <form class="composer" aria-label="回复阿美">
+          <div class="cp-status">
+            <svg class="cp-ring" viewBox="0 0 44 44" role="img" aria-label="10 分钟等待已过去大半">
+              <circle class="rg-t" cx="22" cy="22" r="19"/>
+              <circle class="rg-p" cx="22" cy="22" r="19" stroke-dasharray="81.2 119.4" transform="rotate(-90 22 22)"/>
+              <path d="M22 15.5V22l4 2.6"/>
+            </svg>
+            <p><b><span class="num">3</span> 分 <span class="num">12</span> 秒后自动发出。</b>你一改动内容，它就会停下来等你点发送。</p>
+          </div>
+
+          <div class="cp-box">
+            <textarea class="cp-text" aria-label="回复内容">哈哈是嘛，看来大家都懂那种感觉</textarea>
+            <div class="cp-box-f">
+              <button type="button" class="btn btn--ghost btn--sm" aria-haspopup="listbox"><svg class="ic"><use href="#i-bolt"/></svg>插入快捷回复<svg class="ic"><use href="#i-chev"/></svg></button>
+              <span class="cp-to">回复给 阿美</span>
+            </div>
+          </div>
+
+          <div class="cp-ai">
+            <span class="cp-ai-l"><svg class="ic"><use href="#i-spark"/></svg>让 AI 改</span>
+            <button type="button" class="chip-btn">更简短</button>
+            <button type="button" class="chip-btn">更热情</button>
+            <button type="button" class="chip-btn">换个说法</button>
+            <label class="tell"><input type="text" placeholder="告诉 AI 怎么改" aria-label="告诉 AI 怎么改"><button type="button" aria-label="按这句话重写"><svg class="ic"><use href="#i-send"/></svg></button></label>
+          </div>
+
+          <div class="cp-act">
+            <button type="button" class="btn btn--ghost">忽略</button>
+            <button type="button" class="btn"><svg class="ic"><use href="#i-tag"/></svg>存为关键词规则</button>
+            <button type="button" class="btn btn--primary"><svg class="ic"><use href="#i-send"/></svg>立即发送</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- C 背景信息 -->
+    <aside class="pane ctx" aria-label="背景信息">
+      <section class="cx">
+        <h3 class="cx-t"><svg class="ic"><use href="#i-user"/></svg>粉丝</h3>
+        <div class="fan">
+          <span class="av av--lg av-rose" aria-hidden="true">阿</span>
+          <div><div class="fan-n">阿美</div><div class="fan-k">老粉，常来留言</div></div>
+        </div>
+        <div class="fan-s">
+          <div><b>6<small>次</small></b><span>评论过</span></div>
+          <div><b>3<small>天前</small></b><span>上次评论</span></div>
+          <div><b>5<small>次</small></b><span>已回复</span></div>
+        </div>
+        <div class="fan-tag"><span>线索标签</span><b>无</b><button type="button" class="add"><svg class="ic"><use href="#i-plus"/></svg>加标签</button></div>
+      </section>
+
+      <section class="cx">
+        <h3 class="cx-t"><svg class="ic"><use href="#i-chat"/></svg>她最近的评论</h3>
+        <ul class="hist">
+          <li><time class="num">11-08</time><span>终于有人把定投讲明白了</span></li>
+          <li><time class="num">11-05</time><span>收藏了，慢慢看</span></li>
+          <li><time class="num">10-30</time><span>期待下一期</span></li>
+        </ul>
+      </section>
+
+      <section class="cx">
+        <h3 class="cx-t"><svg class="ic"><use href="#i-video"/></svg>这条作品</h3>
+        <div class="vs">
+          <div><b>12,840</b><span>播放</span></div>
+          <div><b>356</b><span>赞</span></div>
+          <div><b>128</b><span>评论</span></div>
+          <div><b>113</b><span>已回复</span></div>
+        </div>
+        <div class="meter" role="img" aria-label="128 条评论里已回复 113 条"><i style="width:88.3%"></i></div>
+      </section>
+
+      <section class="cx">
+        <h3 class="cx-t"><svg class="ic"><use href="#i-spark"/></svg>这条回复是怎么来的</h3>
+        <ul class="how">
+          <li><span class="how-ic t-jade"><svg class="ic"><use href="#i-spark"/></svg></span><div><b>AI 拟稿</b><span>没有人工改动过</span></div></li>
+          <li><span class="how-ic t-amber"><svg class="ic"><use href="#i-book"/></svg></span><div><b>参考了你的 <span class="num">3</span> 条范例</b><span>语气照着你平时的回复来</span></div></li>
+          <li><span class="how-ic t-slate"><svg class="ic"><use href="#i-tag"/></svg></span><div><b>未命中关键词规则</b><span>所以交给 AI 来写</span></div></li>
+        </ul>
+      </section>
+    </aside>
+
+  </div>
+</main>
+</div>
+
+
+</body>

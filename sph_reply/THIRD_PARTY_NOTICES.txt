@@ -1,0 +1,44 @@
+﻿CraneTalk 服务器 第三方组件授权说明
+
+服务器发布包里除了程序自己的代码（app\sph_reply\），还带了自带的 Python 运行环境和一批第三方组件（runtime\）。它们各自按自己的授权条款发布。这里说明评论博主读视频用到的 PyAV 和它自带的 FFmpeg 等组件：名称、确切版本、授权、源码地址和位置。下面的「runtime\…」是指发布包解压后的文件夹。
+
+这些组件只装在我们自己的服务器上，只供服务器程序内部使用，不对外分发。
+
+一、PyAV 18.1.1（服务器用它解码视频、抽取画面）
+- 授权：BSD-3-Clause
+- 源码：https://github.com/PyAV-Org/PyAV/tree/v18.1.1
+- 位置：runtime\Lib\site-packages\av\
+- 授权原文：runtime\Lib\site-packages\av-18.1.1.dist-info\licenses\ 里的 LICENSE.txt、AUTHORS.rst、AUTHORS.py（PyAV 安装包自带）。
+- 用到的地方：sph_reply\media_fetch.py。只在读抖音视频素材时才导入；导入不了（没装、或老 Windows 上动态库载不进来）就当没装，素材退回「封面加热评」，不影响别的功能。
+- 为什么是 18.1.1 而不是 19：要兼容 Windows Server 2012 R2。PyAV 19 的 libSvtAv1Enc 动态库静态引用 kernel32 的 SetThreadDescription（Windows 10 1607 才有），整条动态库依赖链载不进来，在这种老系统上 import av 会失败；18.1.1 的导入表里没有它。
+
+二、FFmpeg 8.1.3（PyAV 自带）
+- 各库版本：libavcodec 62.28.103、libavformat 62.12.103、libavutil 60.26.103、libavfilter 11.14.103、libavdevice 62.3.103、libswscale 9.5.103、libswresample 6.3.103
+- 授权：LGPL-3.0-or-later（GNU 宽通用公共许可证第 3 版或更高版本）
+- 源码：https://ffmpeg.org/releases/ffmpeg-8.1.3.tar.xz
+- 编译：PyAV 用 pyav-ffmpeg 仓库（https://github.com/PyAV-Org/pyav-ffmpeg）编译 FFmpeg 和第三节的编解码库，用到的每个源码包的下载地址和 sha256 写在该仓库对应发行版的 scripts 目录里（具体发行版标签待核实：本次换版只核对了 DLL 里的版本号，没有核对仓库标签）
+- 位置：runtime\Lib\site-packages\av.libs\ 里 avcodec-62、avformat-62、avutil-60、avfilter-11、avdevice-62、swscale-9、swresample-6 开头的 DLL
+- 按 LGPL 的条款，可以把这些 DLL 换成自己编译的、接口兼容的 FFmpeg。
+- 程序实际用到的：解码 h264、hevc、aac、mjpeg、png、webp，编码 mjpeg（画面存成 JPEG）和 aac（音频存成 m4a，目前默认关闭）。
+
+三、x264、x265 编码器（PyAV 自带）
+- 版本：x264 源码提交 b35605ace3ddf7c1a5d67a2eb553f034aef41d55（DLL 名里的 core 165）；x265 4.3
+- 授权：GPL-2.0-or-later（GNU 通用公共许可证第 2 版或更高版本）
+- 源码：x264 https://code.videolan.org/videolan/x264/-/archive/b35605ace3ddf7c1a5d67a2eb553f034aef41d55/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.bz2
+- 源码：x265 https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz
+- 位置：runtime\Lib\site-packages\av.libs\ 里 libx264-165、libx265 开头的 DLL
+- 服务器程序只解码视频，不调用这两个编码器。它们是 PyAV 安装包自带的，并且 FFmpeg 的 avcodec 动态库在载入时就要求它们存在： 实测，删掉其中任何一个，import av 都会失败（DLL load failed while importing _core），所以保留在发布包里，不能删。
+- 这两个库只在我们自己的服务器上使用，不对外分发。电脑小助手的安装包里带的是同一个 PyAV（含这两个库），那份安装包另附了完整的授权说明和授权原文。
+
+四、其余依赖
+1. runtime\Lib\site-packages\av.libs\ 里的其他库：libdav1d、libvpx-1、libopus-0、libwebp、libwebpmux、libsharpyuv、libSvtAv1Enc、libvmaf、libvpl、libiconv-2、zlib1，以及 MinGW-w64 的运行库 libgcc_s_seh-1、libstdc++-6、libwinpthread-1。这些库的授权以各自上游为准，PyAV 安装包里没有附它们的授权文件。
+2. 其他 Python 依赖（fastapi、uvicorn、requests、pymysql、cryptography、websockets、qrcode、pillow 等）：授权文件在 runtime\Lib\site-packages\ 下各自的 *.dist-info 文件夹里。
+3. 自带的 Python 运行环境：授权文件是 runtime\LICENSE.txt。
+
+五、GNU 许可证原文
+- 官方地址：https://www.gnu.org/licenses/lgpl-3.0.txt 、https://www.gnu.org/licenses/gpl-3.0.txt 、https://www.gnu.org/licenses/gpl-2.0.txt
+
+六、加了 PyAV 之后发布包变大多少
+- PyAV 18.1.1 的 Windows 安装包（cp311-abi3-win_amd64，Python 3.12 可用）约 29 MB（28.3 MiB）；装进发布包后解开约 78 MB：av 约 4 MB，av.libs 约 74 MB（其中 avcodec 18.7 MB、libx265 21.4 MB、libSvtAv1Enc 7.8 MB、avfilter 5.6 MB、avformat 2.7 MB、libx264 2.2 MB，按 MiB 算）。
+- 发布包（zip）预计增加 27 到 29 MB。
+- 只在 Python 3.12 及以上装（发布包自带的运行环境是 Python 3.12）。

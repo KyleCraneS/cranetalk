@@ -1,0 +1,48 @@
+{
+ "success": true,
+ "msg": "成功",
+ "data": {
+  "notes": [
+   {
+    "id": "n1",
+    "type": "normal",
+    "comments_count": 1,
+    "sticky": false,
+    "xsec_token": "tok1",
+    "goods_info": {
+     "goods_name": []
+    },
+    "cocreate": false,
+    "pk_cover_status": 0,
+    "likes": 0,
+    "images_list": [
+     {
+      "url": "https://example.invalid/x.jpg"
+     }
+    ],
+    "schedule_post_time": 0,
+    "ref_tip": 0,
+    "time": "2026-11-18 10:01",
+    "view_count": 23,
+    "permission_code": 0,
+    "permission_msg": "",
+    "tab_status": 1,
+    "xsec_source": "pc_creatormng",
+    "display_title": "笔记标题1",
+    "shared_count": 0,
+    "collected_count": 0,
+    "visible_time": 1794967314
+   }
+  ],
+  "tags": [
+   {
+    "id": "special.note_time_desc",
+    "name": "所有笔记",
+    "notes_count": 1,
+    "checked": true
+   }
+  ],
+  "page": -1
+ },
+ "code": 0
+}

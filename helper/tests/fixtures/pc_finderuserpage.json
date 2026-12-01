@@ -1,0 +1,98 @@
+{
+  "_note": "脱敏样例：字段结构取自 2026-11-12 真机探查（博主主页 /web/pages/profile 第一页，scene 143）；真实响应一页 15 条，这里留 4 条：置顶旧视频、最新视频、已删除视频、普通视频。用户名、昵称、文字、编号全部是假的。2026-11-13 真机核对：请求里 finder_username 是看主页的人自己，username 才是博主（= 响应 contact.username）。",
+  "cgi": "pc_finderuserpage",
+  "cgi_cmdid": 6624,
+  "page": "/web/pages/profile",
+  "req": {
+    "finder_basereq": {
+      "request_id": "1794441600000000002",
+      "scene": 143,
+      "userver_for_h5": 12
+    },
+    "finder_username": "v2_fake_self@finder",
+    "last_buffer": "",
+    "need_fans_count": 0,
+    "object_id": "0",
+    "username": "v2_fake_blogger@finder"
+  },
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": 0, "ErrMsg": {"String": ""}},
+    "object": [
+      {
+        "id": "14000000000000000001",
+        "nickname": "测试博主",
+        "username": "v2_fake_blogger@finder",
+        "object_desc": {"description": "测试置顶视频", "media_type": 4, "media": []},
+        "createtime": 1790000000,
+        "sticky_time": 1794000000,
+        "like_count": 3400,
+        "comment_count": 120,
+        "forward_count": 50,
+        "deletetime": 0,
+        "object_nonce_id": "fake_nonce_0001",
+        "object_status": 0,
+        "session_buffer": "fake_session_buffer_0001",
+        "permission_flag": 0
+      },
+      {
+        "id": "14000000000000000002",
+        "nickname": "测试博主",
+        "username": "v2_fake_blogger@finder",
+        "object_desc": {"description": "测试视频描述一", "media_type": 4, "media": []},
+        "createtime": 1794438000,
+        "like_count": 12,
+        "comment_count": 3,
+        "forward_count": 0,
+        "deletetime": 0,
+        "object_nonce_id": "fake_nonce_0002",
+        "object_status": 0,
+        "session_buffer": "fake_session_buffer_0002",
+        "permission_flag": 0
+      },
+      {
+        "id": "14000000000000000003",
+        "nickname": "测试博主",
+        "username": "v2_fake_blogger@finder",
+        "object_desc": {"description": "测试已删除视频", "media_type": 4, "media": []},
+        "createtime": 1794430000,
+        "like_count": 0,
+        "comment_count": 0,
+        "forward_count": 0,
+        "deletetime": 1794435000,
+        "object_nonce_id": "fake_nonce_0003",
+        "object_status": 0,
+        "session_buffer": "fake_session_buffer_0003",
+        "permission_flag": 0
+      },
+      {
+        "id": "14000000000000000004",
+        "nickname": "测试博主",
+        "username": "v2_fake_blogger@finder",
+        "object_desc": {"description": "测试视频描述二", "media_type": 4, "media": []},
+        "createtime": 1794420000,
+        "like_count": 1,
+        "comment_count": 0,
+        "forward_count": 0,
+        "deletetime": 0,
+        "object_nonce_id": "fake_nonce_0004",
+        "object_status": 0,
+        "session_buffer": "fake_session_buffer_0004",
+        "permission_flag": 0
+      }
+    ],
+    "contact": {
+      "username": "v2_fake_blogger@finder",
+      "nickname": "测试博主",
+      "head_url": "fake_head_url",
+      "signature": "测试签名",
+      "follow_flag": 0
+    },
+    "feeds_count": 4,
+    "continue_flag": 1,
+    "last_buffer": "fake_userpage_last_buffer",
+    "up_continue_flag": 0,
+    "up_lastbuffer": ""
+  }
+}

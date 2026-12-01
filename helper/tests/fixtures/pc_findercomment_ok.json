@@ -1,0 +1,32 @@
+{
+  "_note": "推测样例（发评论接口真机还没验证过）：只保留和其他接口相同的外层结构，成功时 BaseResponse.Ret=0。真机写入测试后按实际返回补充。",
+  "cgi": "pc_findercomment",
+  "cgi_cmdid": 4062,
+  "page": "/web/pages/feed",
+  "req": {
+    "finder_basereq": {
+      "scene": 140,
+      "ctx_info": {
+        "client_report_buff": "fake_report_buff_0001",
+        "context_id": "00000000-0000-4000-8000-000000000001_1794441600000000001"
+      },
+      "userver_for_h5": 12,
+      "request_id": "1794441600000000004",
+      "expt_flag": 1
+    },
+    "optype": 0,
+    "clientid": "00000000-0000-4000-8000-0000000000aa",
+    "scene": 2,
+    "comment_scene": 0,
+    "username": "v2_fake_self@finder",
+    "objectid": "14000000000000000002",
+    "object_nonce_id": "fake_fresh_nonce_0002",
+    "session_buffer": "fake_fresh_session_buffer_0002",
+    "content": "测试评论 写得真好"
+  },
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": 0, "ErrMsg": {"String": ""}}
+  }
+}

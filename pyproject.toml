@@ -1,0 +1,40 @@
+[project]
+name = "sph-reply"
+version = "0.1.0"
+description = "視頻號評論自動回覆工具"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "qrcode[pil]>=7.4",
+    "fastapi>=0.162.5",
+    "uvicorn>=0.54.0",
+    "pymysql>=1.1",
+    "cryptography>=44",
+    "websockets>=13",
+    # 评论博主读视频（抖音服务器执行者）：下载视频后拆画面和音频。只在 Python 3.12 及以上装；没装、或装了载不进来
+    # 都会降级成「封面加热评」，不影响别的功能。
+    # 版本钉在 18.x：为了兼容 Windows Server 2012 R2，av 19 的 libSvtAv1Enc.dll 静态引用 kernel32!SetThreadDescription
+    # （Windows 10 1607 才有），在老系统上整条链载不进来。18.1.1 的导入表里没有它。
+    "av>=18.1.1,<19; python_version >= '3.12'",
+]
+
+[project.scripts]
+sph-reply = "sph_reply.cli:main"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.0",
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sph_reply"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["real_defaults: 不套用 tests/conftest.py 里的 7 天窗口，用 config.DEFAULTS 真正的默认值",
+           "no_fresh_check: 关掉内容兜底（太短、太像重写）：假 AI 每次写同一句的旧测试用"]

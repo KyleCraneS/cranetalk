@@ -1,0 +1,42 @@
+视频号评论小助手 第三方组件授权说明
+
+小助手安装包里除了小助手自己的程序（app\sph_helper\），还带了下面这些第三方组件。它们各自按自己的授权条款发布。这里列出名称、确切版本、授权、源码地址，以及授权原文在安装包里的位置。下面的「runtime\…」「licenses\…」都是指安装包解压后的文件夹。
+
+一、PyAV 19.0.2（小助手用它解码视频、抽取画面和声音）
+- 授权：BSD-3-Clause
+- 源码：https://github.com/PyAV-Org/PyAV/tree/v19.0.2
+- 位置：runtime\Lib\site-packages\av\
+- 授权原文：licenses\PyAV\ 里的 LICENSE.txt、AUTHORS.rst、AUTHORS.py。这三个文件原样复制自 PyAV 安装包的 av-19.0.2.dist-info\licenses\，原处也还保留着。
+
+二、FFmpeg 9.0.2（PyAV 自带）
+- 各库版本：libavcodec 63.1.102、libavformat 63.1.102、libavutil 61.1.102、libavfilter 12.1.102、libavdevice 63.1.102、libswscale 10.1.102、libswresample 7.1.102
+- 授权：LGPL-3.0-or-later（GNU 宽通用公共许可证第 3 版或更高版本）。上面每个库自报的授权都是「LGPL version 3 or later」。
+- 源码：https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+- 编译：PyAV 用 pyav-ffmpeg 仓库的 9.0.2-1 版编译 FFmpeg 和第三、四节的编解码库，仓库地址 https://github.com/PyAV-Org/pyav-ffmpeg/tree/9.0.2-1 。用到的每个源码包的下载地址和 sha256 都写在 https://github.com/PyAV-Org/pyav-ffmpeg/blob/9.0.2-1/scripts/pkg.py
+- 位置：runtime\Lib\site-packages\av.libs\ 里 avcodec-63、avformat-63、avutil-61、avfilter-12、avdevice-63、swscale-10、swresample-7 开头的 DLL
+- 按 LGPL 的条款，你可以把这些 DLL 换成自己编译的、接口兼容的 FFmpeg。
+- LGPL-3.0 和它引用的 GPL-3.0 的原文：见第五节。
+
+三、x264、x265 编码器（PyAV 自带）
+- 版本：x264 源码提交 b35605ace3ddf7c1a5d67a2eb553f034aef41d55（DLL 名里的 core 165）；x265 4.3
+- 授权：GPL-2.0-or-later（GNU 通用公共许可证第 2 版或更高版本）
+- 源码：x264 https://code.videolan.org/videolan/x264/-/archive/b35605ace3ddf7c1a5d67a2eb553f034aef41d55/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.bz2
+- 源码：x265 https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz
+- 位置：runtime\Lib\site-packages\av.libs\ 里 libx264-165、libx265 开头的 DLL
+- 小助手只解码视频，不调用这两个编码器。它们是 PyAV 安装包自带的，删掉后 PyAV 无法加载，所以保留在安装包里。
+- GPL-2.0 的原文：见第五节。
+
+四、其余依赖
+1. av.libs\ 里的其他库：libdav1d、libvpx-1、libopus-0、libwebp、libwebpmux、libsharpyuv、libSvtAv1Enc、libvmaf、libvpl、libiconv-2、zlib1，以及 MinGW-w64 的运行库 libgcc_s_seh-1、libstdc++-6、libwinpthread-1。
+   - PyAV 的 LICENSE 只管 PyAV 自己。这些库的授权以各自上游为准，PyAV 安装包里没有附它们的授权文件。
+   - 第二节的 scripts/pkg.py 里写了版本和源码地址的：dav1d 1.5.4、vpx 1.17.0、opus 1.6.1、webp 1.6.0（libwebp、libwebpmux、libsharpyuv 都出自它）、libsvtav1 4.2.0、libvmaf 3.2.1、libvpl 2.16.0。pkg.py 还列了 png 1.6.58、lamer 3.101.0，av.libs 里没有它们单独的 DLL。
+   - libiconv-2、zlib1 和三个 MinGW-w64 运行库不在 pkg.py 里，这里无法确认它们的版本。
+2. Python 依赖（mitmproxy 等）：大多数的授权文件在 runtime\Lib\site-packages\ 下各自的 *.dist-info 文件夹里，有的在其中的 licenses\ 子文件夹。下面三个例外：
+   - mitmproxy_windows 0.12.15（LGPL-3.0-or-later，里面带的 WinDivert 2.2.2 按 LGPL-3.0 或 GPL-2.0 双授权）：授权文件在 runtime\Lib\site-packages\mitmproxy_windows\LICENSE，安装包另外原样复制了一份到 licenses\WinDivert\LICENSE.txt。
+   - publicsuffix2（MIT 和 MPL-2.0）：MPL-2.0 原文在 runtime\Lib\site-packages\publicsuffix2\mpl-2.0.LICENSE，MIT 条款写在同一文件夹 __init__.py 的开头。
+   - mitmproxy_rs 0.12.15：安装包里没有它的授权文件，授权见上游 https://github.com/mitmproxy/mitmproxy-rs
+3. 自带的 Python 运行环境：授权文件是 runtime\LICENSE.txt。
+
+五、GNU 许可证原文
+- licenses\WinDivert\LICENSE.txt 依次收录了 LGPL-3.0、GPL-3.0、GPL-2.0 三份全文（原样复制自 mitmproxy_windows\LICENSE）。
+- 官方地址：https://www.gnu.org/licenses/lgpl-3.0.txt 、https://www.gnu.org/licenses/gpl-3.0.txt 、https://www.gnu.org/licenses/gpl-2.0.txt

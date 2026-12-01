@@ -1,0 +1,41 @@
+# 注意：.gitignore 不支持行尾注释，注释一律单独成行。
+
+# ---------- 运行数据和密钥（绝不能进库） ----------
+# 评论库、登录凭证、二维码、素材、密钥文件
+data/
+*.db
+*.db.lock
+# Windows DPAPI 加密的密钥/登录态
+*.dpapi
+*.dpapi.tmp
+*.key
+*.pem
+.env
+.env.*
+secrets/
+
+# ---------- 本机工具和缓存 ----------
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.claude/
+*.log
+
+# ---------- 打包产物 ----------
+dist/
+build/
+*.zip
+
+# ---------- 本机开发用的浏览器和探查输出 ----------
+# 可以把 Chromium 109 放在 spikes/browser109/chrome-win/ 供本机开发用，不提交
+spikes/
+
+# ---------- 设计稿截图 ----------
+design/shots/
+design/mockups/
+*.png
+*.jpg
+*.jpeg

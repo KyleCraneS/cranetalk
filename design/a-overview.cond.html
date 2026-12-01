@@ -1,0 +1,375 @@
+
+<!--symbols-->
+<div class="app">
+  <!-- ============ sidebar ============ -->
+  <aside class="side" aria-label="主导航">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path class="m-b" d="M7 11.5A4.5 4.5 0 0 1 11.5 7h9A4.5 4.5 0 0 1 25 11.5v6a4.5 4.5 0 0 1-4.5 4.5H15l-4.8 3.8V22A4.5 4.5 0 0 1 7 17.5v-6Z"/><path class="m-s" d="M16 9.6l1.3 3.3 3.3 1.3-3.3 1.3-1.3 3.3-1.3-3.3-3.3-1.3 3.3-1.3 1.3-3.3Z"/></svg>
+      </span>
+      <div>
+        <div class="brand-n">视频号评论助手</div>
+        <div class="brand-s">本机运行</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <div class="nav-g">工作台</div>
+      <a href="a-overview.html" aria-current="page"><svg class="ic"><use href="#i-grid"/></svg>总览</a>
+      <a href="a-inbox.html"><svg class="ic"><use href="#i-chat"/></svg>评论<span class="badge badge--amber" aria-label="5 条待处理">5</span></a>
+      <a href="#"><svg class="ic"><use href="#i-flame"/></svg>线索<span class="badge badge--rose" aria-label="7 条新线索">7</span></a>
+      <div class="nav-g">内容</div>
+      <a href="#"><svg class="ic"><use href="#i-video"/></svg>作品</a>
+      <a href="#"><svg class="ic"><use href="#i-book"/></svg>话术</a>
+      <div class="nav-g">系统</div>
+      <a href="#"><svg class="ic"><use href="#i-sliders"/></svg>设置</a>
+      <a href="#"><svg class="ic"><use href="#i-list"/></svg>记录</a>
+    </nav>
+    <div class="acct">
+      <span class="acct-av" aria-hidden="true">理</span>
+      <div>
+        <div class="acct-n">理财小课堂</div>
+        <div class="acct-s"><span class="ok"><svg class="ic"><use href="#i-check"/></svg>登录有效</span><span>2 分钟前同步</span></div>
+      </div>
+    </div>
+  </aside>
+  <div class="main">
+    <!-- ============ top bar ============ -->
+    <header class="top">
+      <h1>总览</h1>
+      <span class="live"><i></i>自动发送中</span>
+      <div class="top-r">
+        <div class="seg" role="radiogroup" aria-label="回复方式">
+          <button role="radio" aria-checked="false">我确认后发</button>
+          <button role="radio" aria-checked="true"><svg class="ic ic--s"><use href="#i-clock"/></svg>延迟 10 分钟自动发</button>
+          <button role="radio" aria-checked="false">全自动</button>
+        </div>
+        <button class="btn"><svg class="ic"><use href="#i-pause"/></svg>暂停自动发送</button>
+        <button class="btn btn--primary"><svg class="ic"><use href="#i-sync"/></svg>立即同步</button>
+        <button class="btn btn--icon theme" id="theme" aria-label="切换深色或浅色"><svg class="ic i-moon"><use href="#i-moon"/></svg><svg class="ic i-sun"><use href="#i-sun"/></svg></button>
+      </div>
+    </header>
+    <main class="page">
+      <div class="dash">
+        <!-- ============ KPI row ============ -->
+        <section class="kpis" aria-label="今日数据">
+          <article class="card kpi">
+            <div class="kpi-h"><span class="tile tile--sky"><svg class="ic"><use href="#i-chat"/></svg></span>今日新评论</div>
+            <div class="kpi-v">
+              <b class="kpi-n">46</b>
+              <div class="kpi-m"><svg viewBox="-3 -3 136 38" preserveAspectRatio="none" role="img" aria-label="近 14 天每日新评论，今天 46 条"><path class="sp-area" d="M0 16.6L10 19.1 20 13.2 30 9 40 24.1 50 26.7 60 10.7 70 5.7 80 8.2 90 12.4 100 18.3 110 14.9 120 8.2 130 4V34H0Z"/><path class="sp-line" d="M0 16.6L10 19.1 20 13.2 30 9 40 24.1 50 26.7 60 10.7 70 5.7 80 8.2 90 12.4 100 18.3 110 14.9 120 8.2 130 4"/><path class="sp-dot" d="M130 4h.01"/></svg></div>
+            </div>
+            <div class="kpi-f"><span class="delta"><svg class="ic ic--s"><use href="#i-up"/></svg>+12%</span>较昨日</div>
+          </article>
+          <article class="card kpi">
+            <div class="kpi-h"><span class="tile tile--indigo"><svg class="ic"><use href="#i-reply"/></svg></span>今日已回复</div>
+            <div class="kpi-v">
+              <b class="kpi-n">39</b>
+              <div class="kpi-m"><svg viewBox="0 0 137 32" preserveAspectRatio="none" role="img" aria-label="近 14 天每日回复数，分自动和手动，今天 39 条"><g class="mb-old"><path class="mb-auto" d="M0 15.2h7V32H0zM10 16.6h7V32h-7zM20 13.1h7V32h-7zM30 10.3h7V32h-7zM40 20.8h7V32h-7zM50 21.5h7V32h-7zM60 11h7v21h-7zM70 7.5h7V32h-7zM80 8.9h7V32h-7zM90 12.4h7V32h-7zM100 16.6h7V32h-7zM110 13.1h7V32h-7zM120 8.2h7V32h-7z"/><path class="mb-man" d="M0 12.1h7v2.1H0zM10 14.2h7v1.4h-7zM20 9.3h7v2.8h-7zM30 5.8h7v3.5h-7zM40 17.7h7v2.1h-7zM50 19.1h7v1.4h-7zM60 7.2h7V10h-7zM70 3h7v3.5h-7zM80 5.1h7v2.8h-7zM90 7.9h7v3.5h-7zM100 13.5h7v2.1h-7zM110 10.7h7v1.4h-7zM120 4.4h7v2.8h-7z"/></g><path class="mb-auto" d="M130 8.9h7V32h-7z"/><path class="mb-man" d="M130 3.7h7v4.2h-7z"/></svg></div>
+            </div>
+            <div class="kpi-f"><i class="sw sw--auto"></i>自动 <b class="num">33</b><i class="sw sw--man" style="margin-left:6px"></i>手动 <b class="num">6</b></div>
+          </article>
+          <article class="card kpi">
+            <div class="kpi-h"><span class="tile tile--brand"><svg class="ic"><use href="#i-bolt"/></svg></span>自动回复率</div>
+            <div class="kpi-v">
+              <b class="kpi-n">86<small class="pct">%</small></b>
+              <div class="kpi-m"><svg class="ring" viewBox="0 0 40 40" role="img" aria-label="自动回复率 86%"><circle class="rt" cx="20" cy="20" r="15"/><circle class="rv" cx="20" cy="20" r="15" stroke-dasharray="81.05 94.25" transform="rotate(-90 20 20)"/></svg></div>
+            </div>
+            <div class="kpi-f">近 7 天</div>
+          </article>
+          <article class="card kpi kpi--todo">
+            <div class="kpi-h"><span class="tile tile--amber"><svg class="ic"><use href="#i-inbox"/></svg></span>待你处理</div>
+            <div class="kpi-v">
+              <b class="kpi-n">5</b>
+              <div class="kpi-m"><div class="pips" role="img" aria-label="需人工 3 条，线索 2 条"><i class="p-need"></i><i class="p-need"></i><i class="p-need"></i><i class="p-lead"></i><i class="p-lead"></i></div></div>
+            </div>
+            <div class="kpi-f"><i class="sw sw--need"></i>需人工 <b class="num">3</b><i class="sw sw--lead" style="margin-left:6px"></i>线索 <b class="num">2</b></div>
+          </article>
+          <article class="card kpi">
+            <div class="kpi-h"><span class="tile tile--rose"><svg class="ic"><use href="#i-flame"/></svg></span>新线索</div>
+            <div class="kpi-v">
+              <b class="kpi-n">7</b>
+              <div class="kpi-m"><div class="stack" role="img" aria-label="陈先生、老周，另有 5 位"><span class="av av--4">陈</span><span class="av av--6">老</span><span class="av more">+5</span></div></div>
+            </div>
+            <div class="kpi-f">其中 <b class="num">2</b> 条等你跟进</div>
+          </article>
+          <article class="card kpi">
+            <div class="kpi-h"><span class="tile tile--slate"><svg class="ic"><use href="#i-timer"/></svg></span>回复用时中位数</div>
+            <div class="kpi-v">
+              <b class="kpi-n">11<small>分钟</small></b>
+              <div class="kpi-m"><div class="bullet" role="img" aria-label="中位数 11 分钟，设定的延迟是 10 分钟"><i></i><em></em></div></div>
+            </div>
+            <div class="kpi-f">竖线为 10 分钟延迟</div>
+          </article>
+        </section>
+        <!-- ============ hero: next 60 minutes ============ -->
+        <section class="hero" aria-labelledby="h-next">
+          <div class="hero-h">
+            <span class="hero-tile"><svg class="ic"><use href="#i-clock"/></svg></span>
+            <h2 id="h-next">接下来 60 分钟</h2>
+            <span class="hero-count">排了<b>5</b>条回复</span>
+            <span class="quiet"><svg class="ic"><use href="#i-moon"/></svg><b>静默时段 23:00–08:00</b><i class="q-now"></i><span class="q-now">现在 20:48，未生效</span></span>
+          </div>
+          <div class="hero-b">
+            <div class="next">
+              <span class="next-k">下一条</span>
+              <div class="next-t">
+                <span class="cd" aria-label="3 分 12 秒">03:12</span>
+                <div class="next-w">
+                  <span>后回复</span>
+                  <span class="next-who"><span class="av av--1">阿</span>阿美</span>
+                </div>
+              </div>
+            </div>
+            <div class="draft">
+              <dl>
+                <dt>粉丝评论</dt><dd>哈哈哈太真实了</dd>
+                <dt>AI 回复</dt><dd class="reply">哈哈是嘛，看来大家都懂那种感觉</dd>
+              </dl>
+              <div class="draft-a">
+                <button class="hbtn hbtn--solid"><svg class="ic ic--s"><use href="#i-send"/></svg>立即发送</button>
+                <button class="hbtn">修改</button>
+                <button class="hbtn hbtn--text">取消这条</button>
+              </div>
+            </div>
+          </div>
+          <div class="tl" role="img" aria-label="发送时间轴：阿美 3 分 12 秒后，路人甲 7 分后，Lily 9 分后，小鱼 21 分后，晴天 34 分后">
+            <div class="tl-plot">
+              <div class="mk mk--l3 mk--next" style="left:5.333%"><div class="mk-chip"><span class="av av--1">阿</span>阿美<span class="num">3 分 12 秒后</span></div></div>
+              <div class="mk mk--l2" style="left:11.667%"><div class="mk-chip"><span class="av av--2">路</span>路人甲<span class="num">7 分后</span></div></div>
+              <div class="mk" style="left:15%"><div class="mk-chip"><span class="av av--5">L</span>Lily<span class="num">9 分后</span></div></div>
+              <div class="mk" style="left:35%"><div class="mk-chip"><span class="av av--7">小</span>小鱼<span class="num">21 分后</span></div></div>
+              <div class="mk" style="left:56.667%"><div class="mk-chip"><span class="av av--6">晴</span>晴天<span class="num">34 分后</span></div></div>
+            </div>
+            <div class="tl-track"></div>
+            <div class="tl-lab" aria-hidden="true">
+              <span style="left:0"><b>现在</b><i class="num">20:48</i></span>
+              <span style="left:16.667%"><b>10 分</b><i class="num">20:58</i></span>
+              <span style="left:33.333%"><b>20 分</b><i class="num">21:08</i></span>
+              <span style="left:50%"><b>30 分</b><i class="num">21:18</i></span>
+              <span style="left:66.667%"><b>40 分</b><i class="num">21:28</i></span>
+              <span style="left:83.333%"><b>50 分</b><i class="num">21:38</i></span>
+              <span style="left:100%"><b>60 分钟后</b><i class="num">21:48</i></span>
+            </div>
+          </div>
+        </section>
+        <!-- ============ todo ============ -->
+        <section class="card todo" aria-labelledby="h-todo">
+          <div class="card-h">
+            <span class="tile tile--amber"><svg class="ic"><use href="#i-inbox"/></svg></span>
+            <h2 id="h-todo">待你处理</h2>
+            <span class="todo-n">5</span>
+            <div class="end"><a class="link" href="a-inbox.html">全部</a></div>
+          </div>
+          <ul class="todo-list">
+            <li class="todo-row">
+              <span class="av av--3">小</span>
+              <div class="todo-m"><div class="todo-1"><b>小王</b><span class="todo-why">AI 没有把握</span></div><p class="todo-q">定投多久比较合适？</p></div>
+              <span class="pill pill--amber"><svg class="ic ic--s"><use href="#i-user"/></svg>需人工</span>
+            </li>
+            <li class="todo-row">
+              <span class="av av--4">陈</span>
+              <div class="todo-m"><div class="todo-1"><b>陈先生</b><span class="todo-why">留了联系方式</span></div><p class="todo-q">想了解合作，电话 139****1234</p></div>
+              <span class="pill pill--rose"><svg class="ic ic--s"><use href="#i-flame"/></svg>线索</span>
+            </li>
+            <li class="todo-row">
+              <span class="av av--8">匿</span>
+              <div class="todo-m"><div class="todo-1"><b>匿名用户</b><span class="todo-why">命中关键词 <mark>投诉</mark></span></div><p class="todo-q">讲得不对，我要投诉</p></div>
+              <span class="pill pill--amber"><svg class="ic ic--s"><use href="#i-user"/></svg>需人工</span>
+            </li>
+            <li class="todo-row">
+              <span class="av av--9">大</span>
+              <div class="todo-m"><div class="todo-1"><b>大刘</b><span class="todo-why">AI 没有把握</span></div><p class="todo-q">背景音乐是什么歌</p></div>
+              <span class="pill pill--amber"><svg class="ic ic--s"><use href="#i-user"/></svg>需人工</span>
+            </li>
+            <li class="todo-row">
+              <span class="av av--6">老</span>
+              <div class="todo-m"><div class="todo-1"><b>老周</b><span class="todo-why">有意向</span></div><p class="todo-q">这个多少钱可以开始呀</p></div>
+              <span class="pill pill--rose"><svg class="ic ic--s"><use href="#i-flame"/></svg>线索</span>
+            </li>
+          </ul>
+          <div class="todo-f"><a class="btn" href="a-inbox.html">去评论里处理</a></div>
+        </section>
+        <!-- ============ 14-day trend ============ -->
+        <section class="card trend" aria-labelledby="h-trend">
+          <div class="card-h">
+            <h2 id="h-trend">近 14 天趋势</h2>
+            <span class="sub">每天的新评论和回复</span>
+            <div class="end legend">
+              <span><i class="lg-line"></i>新评论 <b>483</b></span>
+              <span><i class="sw sw--auto"></i>自动回复 <b>377</b></span>
+              <span><i class="sw sw--man"></i>手动回复 <b>52</b></span>
+            </div>
+          </div>
+          <div class="chart">
+            <div class="chart-y" aria-hidden="true">
+              <span style="top:0">50</span><span style="top:20%">40</span><span style="top:40%">30</span><span style="top:60%">20</span><span style="top:80%">10</span><span style="top:100%">0</span>
+            </div>
+            <div class="chart-p">
+              <svg viewBox="0 0 700 180" preserveAspectRatio="none" role="img" aria-label="近 14 天每日新评论折线，以及自动回复和手动回复的堆叠柱。今天新评论 46，自动回复 33，手动回复 6。">
+                <rect class="g-today" x="650" y="0" width="50" height="180" rx="4"/>
+                <path class="g-grid" d="M0 0H700M0 36H700M0 72H700M0 108H700M0 144H700"/>
+                <path class="b-auto" d="M14 93.6h22V180h-22zM64 100.8h22V180h-22zM114 82.8h22V180h-22zM164 68.4h22V180h-22zM214 122.4h22V180h-22zM264 126h22v54h-22zM314 72h22v108h-22zM364 54h22v126h-22zM414 61.2h22V180h-22zM464 79.2h22V180h-22zM514 100.8h22V180h-22zM564 82.8h22V180h-22zM614 57.6h22V180h-22zM664 61.2h22V180h-22z"/>
+                <path class="b-man" d="M14 81.3h22v10.8h-22zM64 92.1h22v7.2h-22zM114 66.9h22v14.4h-22zM164 48.9h22v18h-22zM214 110.1h22v10.8h-22zM264 117.3h22v7.2h-22zM314 56.1h22v14.4h-22zM364 34.5h22v18h-22zM414 45.3h22v14.4h-22zM464 59.7h22v18h-22zM514 88.5h22v10.8h-22zM564 74.1h22v7.2h-22zM614 41.7h22v14.4h-22zM664 38.1h22v21.6h-22z"/>
+                <path class="g-base" d="M0 180H700"/>
+                <path class="l-halo" d="M25 68.4h.01M75 79.2h.01M125 54h.01M175 36h.01M225 100.8h.01M275 111.6h.01M325 43.2h.01M375 21.6h.01M425 32.4h.01M475 50.4h.01M525 75.6h.01M575 61.2h.01M625 32.4h.01M675 14.4h.01"/>
+                <path class="l-new" d="M25 68.4L75 79.2 125 54 175 36 225 100.8 275 111.6 325 43.2 375 21.6 425 32.4 475 50.4 525 75.6 575 61.2 625 32.4 675 14.4"/>
+                <path class="l-dot" d="M25 68.4h.01M75 79.2h.01M125 54h.01M175 36h.01M225 100.8h.01M275 111.6h.01M325 43.2h.01M375 21.6h.01M425 32.4h.01M475 50.4h.01M525 75.6h.01M575 61.2h.01M625 32.4h.01M675 14.4h.01"/>
+              </svg>
+              <span class="chart-tag" style="left:96.430%;top:8%">46</span>
+            </div>
+            <div class="chart-x" aria-hidden="true">
+              <span>10-29</span><span>10-30</span><span>10-31</span><span>11-01</span><span>11-02</span><span>11-03</span><span>11-04</span><span>11-05</span><span>11-06</span><span>11-07</span><span>11-08</span><span>11-09</span><span>11-10</span><span class="now">今天</span>
+            </div>
+          </div>
+        </section>
+        <!-- ============ destination ============ -->
+        <section class="card dest" aria-labelledby="h-dest">
+          <div class="card-h">
+            <h2 id="h-dest">评论去向</h2>
+            <span class="sub">近 7 天</span>
+          </div>
+          <div class="dest-b">
+            <div class="donut">
+              <svg viewBox="0 0 140 140" role="img" aria-label="近 7 天 306 条评论的去向">
+                <circle class="d-track" cx="70" cy="70" r="52"/>
+                <g transform="rotate(-90 70 70)">
+                  <circle class="d-auto" cx="70" cy="70" r="52" stroke-dasharray="220.09 326.73" stroke-dashoffset="0"/>
+                  <circle class="d-man" cx="70" cy="70" r="52" stroke-dasharray="31.1 326.73" stroke-dashoffset="-222.09"/>
+                  <circle class="d-need" cx="70" cy="70" r="52" stroke-dasharray="17.22 326.73" stroke-dashoffset="-255.19"/>
+                  <circle class="d-skip" cx="70" cy="70" r="52" stroke-dasharray="44.98 326.73" stroke-dashoffset="-274.41"/>
+                  <circle class="d-wait" cx="70" cy="70" r="52" stroke-dasharray="3.34 326.73" stroke-dashoffset="-321.39"/>
+                </g>
+              </svg>
+              <div class="donut-c"><b>306</b><span>条评论</span></div>
+            </div>
+            <ul class="dest-l">
+              <li><i class="sw sw--auto"></i>自动回复<b>208</b><em>68%</em></li>
+              <li><i class="sw sw--man"></i>手动回复<b>31</b><em>10%</em></li>
+              <li><i class="sw sw--need"></i>需人工<b>18</b><em>6%</em></li>
+              <li><i class="sw sw--skip"></i>已忽略<b>44</b><em>14%</em></li>
+              <li><i class="sw sw--wait"></i>等待发送<b>5</b><em>2%</em></li>
+            </ul>
+          </div>
+          <p class="dest-f">已回复 <b>239</b> 条，其中 AI 自动回了 <b>208</b> 条</p>
+        </section>
+        <!-- ============ heat strip ============ -->
+        <section class="card heatc" aria-labelledby="h-heat">
+          <div class="card-h">
+            <h2 id="h-heat">评论活跃时段</h2>
+            <span class="sub">按小时统计</span>
+            <div class="end ramp" aria-label="颜色越深评论越多"><span>0</span><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><span>30 以上</span></div>
+          </div>
+          <ol class="heat" aria-label="0 点到 23 点各小时评论数">
+            <li class="h1" style="--v:3"><i class="hb"></i><b class="hc">3</b><span class="hh">0</span></li>
+            <li class="h1" style="--v:1"><i class="hb"></i><b class="hc">1</b><span class="hh">1</span></li>
+            <li class="h0" style="--v:0"><i class="hb"></i><b class="hc">0</b><span class="hh">2</span></li>
+            <li class="h0" style="--v:0"><i class="hb"></i><b class="hc">0</b><span class="hh">3</span></li>
+            <li class="h0" style="--v:0"><i class="hb"></i><b class="hc">0</b><span class="hh">4</span></li>
+            <li class="h1" style="--v:1"><i class="hb"></i><b class="hc">1</b><span class="hh">5</span></li>
+            <li class="h1" style="--v:4"><i class="hb"></i><b class="hc">4</b><span class="hh">6</span></li>
+            <li class="h1" style="--v:9"><i class="hb"></i><b class="hc">9</b><span class="hh">7</span></li>
+            <li class="h2" style="--v:14"><i class="hb"></i><b class="hc">14</b><span class="hh">8</span></li>
+            <li class="h2" style="--v:12"><i class="hb"></i><b class="hc">12</b><span class="hh">9</span></li>
+            <li class="h2" style="--v:11"><i class="hb"></i><b class="hc">11</b><span class="hh">10</span></li>
+            <li class="h2" style="--v:16"><i class="hb"></i><b class="hc">16</b><span class="hh">11</span></li>
+            <li class="h4" style="--v:31"><i class="hb"></i><b class="hc">31</b><span class="hh">12</span></li>
+            <li class="h3" style="--v:27"><i class="hb"></i><b class="hc">27</b><span class="hh">13</span></li>
+            <li class="h2" style="--v:13"><i class="hb"></i><b class="hc">13</b><span class="hh">14</span></li>
+            <li class="h2" style="--v:12"><i class="hb"></i><b class="hc">12</b><span class="hh">15</span></li>
+            <li class="h2" style="--v:14"><i class="hb"></i><b class="hc">14</b><span class="hh">16</span></li>
+            <li class="h2" style="--v:18"><i class="hb"></i><b class="hc">18</b><span class="hh">17</span></li>
+            <li class="h3" style="--v:22"><i class="hb"></i><b class="hc">22</b><span class="hh">18</span></li>
+            <li class="h3" style="--v:28"><i class="hb"></i><b class="hc">28</b><span class="hh">19</span></li>
+            <li class="h4" style="--v:39"><em class="now">现在 20:48</em><i class="hb"></i><b class="hc">39</b><span class="hh">20</span></li>
+            <li class="h4" style="--v:36"><i class="hb"></i><b class="hc">36</b><span class="hh">21</span></li>
+            <li class="h3" style="--v:25"><i class="hb"></i><b class="hc">25</b><span class="hh">22</span></li>
+            <li class="h2" style="--v:11"><i class="hb"></i><b class="hc">11</b><span class="hh">23</span></li>
+          </ol>
+          <div class="qband" aria-hidden="true">
+            <span style="grid-column:1 / span 8"><svg class="ic ic--s"><use href="#i-moon"/></svg>静默 23:00–08:00</span>
+            <span style="grid-column:24 / span 1"></span>
+          </div>
+          <div class="heat-f">
+            <div>高峰 <b>20:00–21:00</b> 共 <b>39</b> 条</div>
+            <div>静默时段内 <b>29</b> 条，占 <b>8%</b></div>
+          </div>
+        </section>
+        <!-- ============ run state ============ -->
+        <section class="card stat" aria-labelledby="h-stat">
+          <div class="card-h">
+            <h2 id="h-stat">运行状态</h2>
+            </div>
+          <div class="model">
+            <span class="tile tile--emerald"><svg class="ic"><use href="#i-chip"/></svg></span>
+            <div><div class="model-k">AI 模型</div><div class="model-n">example-model</div></div>
+            <span class="pill pill--emerald"><svg class="ic ic--s"><use href="#i-check"/></svg>已连接</span>
+          </div>
+          <div class="quota">
+            <div>
+              <div class="quota-k">24 小时已发</div>
+              <div class="quota-v"><b>39</b>/ 上限 100</div>
+              <div class="meter" role="img" aria-label="24 小时已发 39，上限 100"><i style="width:39%"></i></div>
+            </div>
+            <div>
+              <div class="quota-k">本小时已发</div>
+              <div class="quota-v"><b>6</b>/ 上限 20</div>
+              <div class="meter" role="img" aria-label="本小时已发 6，上限 20"><i style="width:30%"></i></div>
+            </div>
+          </div>
+          <ul class="kv">
+            <li><svg class="ic"><use href="#i-moon"/></svg>静默时段<b>23:00–08:00</b></li>
+            <li><svg class="ic"><use href="#i-sync"/></svg>下次同步<b>3 分钟后</b></li>
+          </ul>
+        </section>
+        <!-- ============ works ============ -->
+        <section class="card works" aria-labelledby="h-works">
+          <div class="card-h">
+            <h2 id="h-works">作品表现</h2>
+            <span class="sub">按播放量排</span>
+            <div class="end"><a class="link" href="#">全部作品</a></div>
+          </div>
+          <table class="tbl">
+            <thead><tr><th scope="col">作品</th><th scope="col">播放</th><th scope="col">赞</th><th scope="col">评论</th><th scope="col">已回复</th><th scope="col">回复率</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="work"><span class="thumb" style="--g:var(--thumb-1)"><svg class="ic ic--fill"><use href="#i-play"/></svg></span><b>三分钟看懂基金定投</b></div></td>
+                <td class="strong">12,840</td><td>356</td><td>128</td><td>113</td>
+                <td><div class="cov"><div class="meter"><i style="width:88%"></i></div><b>88%</b></div></td>
+              </tr>
+              <tr>
+                <td><div class="work"><span class="thumb" style="--g:var(--thumb-2)"><svg class="ic ic--fill"><use href="#i-play"/></svg></span><b>新手理财常见的五个坑</b></div></td>
+                <td class="strong">5,230</td><td>97</td><td>61</td><td>54</td>
+                <td><div class="cov"><div class="meter"><i style="width:89%"></i></div><b>89%</b></div></td>
+              </tr>
+              <tr>
+                <td><div class="work"><span class="thumb" style="--g:var(--thumb-3)"><svg class="ic ic--fill"><use href="#i-play"/></svg></span><b>年终奖怎么打理</b></div></td>
+                <td class="strong">3,912</td><td>80</td><td>37</td><td>31</td>
+                <td><div class="cov"><div class="meter"><i style="width:84%"></i></div><b>84%</b></div></td>
+              </tr>
+              <tr>
+                <td><div class="work"><span class="thumb" style="--g:var(--thumb-4)"><svg class="ic ic--fill"><use href="#i-play"/></svg></span><b>没人评论的视频</b></div></td>
+                <td class="strong">64</td><td>2</td><td>0</td><td>0</td>
+                <td><span class="cov-none">还没有评论</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <!-- ============ feed ============ -->
+        <section class="card feed" aria-labelledby="h-feed">
+          <div class="card-h">
+            <h2 id="h-feed">动态</h2>
+            <div class="end"><a class="link" href="#">全部记录</a></div>
+          </div>
+          <ol>
+            <li><time>20:46</time><span class="dot tile--indigo"><svg class="ic"><use href="#i-spark"/></svg></span><p>自动回复 <b>Lily</b></p><p>不客气呀，希望能帮到你</p></li>
+            <li><time>20:41</time><span class="dot tile--sky"><svg class="ic"><use href="#i-sync"/></svg></span><p>同步到 <b class="num">3</b> 条新评论</p><p>已拟回复 2 条，转人工 1 条</p></li>
+            <li><time>20:33</time><span class="dot tile--emerald"><svg class="ic"><use href="#i-reply"/></svg></span><p>手动回复 <b>老李</b></p><p>一百块就能开始，具体看主页置顶</p></li>
+            <li><time>20:30</time><span class="dot tile--amber"><svg class="ic"><use href="#i-hash"/></svg></span><p>规则「多少钱、起投」命中 <b class="num">1</b> 次</p></li>
+            <li><time>20:12</time><span class="dot tile--indigo"><svg class="ic ic--fill"><use href="#i-play"/></svg></span><p>已恢复自动发送</p></li>
+            <li><time>19:58</time><span class="dot tile--emerald"><svg class="ic"><use href="#i-shield"/></svg></span><p>登录成功</p><p>理财小课堂</p></li>
+          </ol>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>

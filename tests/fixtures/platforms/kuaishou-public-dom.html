@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>公开作品页评论区样本</title>
+<!-- 照 只读采样的快手公开作品页（www.kuaishou.com/short-video/...）评论区结构简化：
+     一级评论是 .comment-item，Vue 2 组件挂在它上面（__vue__.$props.comment／currentAuthor）；
+     有楼中楼时它里面有 span.more-sub-expand「查看更多回复」；点了以后楼中楼画成 .comment-sub-item，
+     上面挂 __vue__.$props.subComment（这条楼中楼）和 $props.comment（它的一级评论）。内容、名字、id 都是假的。 -->
+<style>
+  body { margin: 0; font: 14px sans-serif; }
+  .comment-item { padding: 12px; border-bottom: 1px solid #ddd; }
+  .more-sub-expand { color: #666; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="short-video-detail">
+  <div class="short-video-info">
+    <div class="comment-container vertical-comment dark-mode">
+      <div class="comment-list">
+        <div class="comment-item comment-list-item dark-mode" id="c1001">
+          <div class="comment-item-body">
+            <div class="comment-item-content"><span class="comment-content">内容1001</span></div>
+            <div class="sub-comment-list">
+              <div class="comment-sub-item sub-comment-item dark-mode" id="s5001"><span>谢谢😊</span></div>
+              <div class="comment-sub-item sub-comment-item dark-mode" id="s5002"><span>混进来的别的评论的楼中楼</span></div>
+              <div class="comment-sub-item sub-comment-item dark-mode" id="s5003"><span>没有 subComment</span></div>
+            </div>
+            <div class="more-sub"><span class="more-sub-expand">查看更多回复</span></div>
+          </div>
+        </div>
+        <div class="comment-item comment-list-item dark-mode" id="c1002">
+          <div class="comment-item-body">
+            <div class="comment-item-content"><span class="comment-content">内容1002</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  var author = {id: "3xowner000000001", name: "我的号", __typename: "VisionVideoAuthor"};
+  document.getElementById("c1001").__vue__ = {$props: {
+    comment: {commentId: "1001", authorId: "3xcommenter00001", content: "内容1001", hasSubComments: true, status: "done"},
+    currentAuthor: author, currentWork: {id: "3xab"}}};
+  var root1001 = document.getElementById("c1001").__vue__.$props.comment;
+  document.getElementById("s5001").__vue__ = {$props: {comment: root1001, currentAuthor: author,
+    subComment: {commentId: "5001", authorId: "3xowner000000001", content: "谢谢😊", timestamp: 1795008003000,
+                 replyTo: "3xcommenter00001", status: "done"}}};
+  document.getElementById("s5002").__vue__ = {$props: {comment: {commentId: "1002"}, currentAuthor: author,
+    subComment: {commentId: "5002", authorId: "3xsomeone0000001", content: "别的", timestamp: 1795008004000}}};
+  document.getElementById("s5003").__vue__ = {$props: {comment: root1001, currentAuthor: author}};
+  document.getElementById("c1002").__vue__ = {$props: {
+    comment: {commentId: "1002", authorId: "3xcommenter00002", content: "内容1002", hasSubComments: false, status: "done"},
+    currentAuthor: author, currentWork: {id: "3xab"}}};
+</script>
+</body>
+</html>

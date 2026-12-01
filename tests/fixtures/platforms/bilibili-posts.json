@@ -1,0 +1,684 @@
+{
+ "platform": "bilibili",
+ "captured": "2026-11-18",
+ "note": "真实响应去敏后的样本（sph-reply platform-probe 采集）。只有键名、类型、结构、列表长度是真的，值大多是占位。【字符串】一律换成 <text len=N>（N 是原长度），网址换成 <url>；例外只有两种：① 不透明 id 类键（id、*_id、*Id、*ID、uid、sec_uid、cid、token、xsec_token、cursor、pcursor、*cursor、pcursorV2）只保留长度和字符类别（NFKC 归一后 ASCII 数字→1、ASCII 字母→a，- _ . = / + @ : ~ 照留，其余字符→x；像手机号的换成 <phone>）；但键名（转小写）含 nick、name、wechat、weixin、wx、qq、email、mail、phone、mobile、unique、kwai、account、alias、handle，或有 red、tel、short 这个词的（例如 unique_id、red_id、kwaiId、short_id），是使用者自己取的账号名，照样 <text len=N>，形状也不留；② 结构键（type、status、media_type、aweme_type、note_type、content_type、comment_type、level、label_type）下 16 字以内、只含小写字母数字下划线的值原样，其中纯数字串只放行 6 位以内（更长的像手机号→<phone>，否则 <text>）。【数字】只有这几种原样，其余都换成同位数的 1…1（负号保留，小数按整数部分）：计数键——键名（转小写、去掉分隔符）以 count、cnt、num、total 结尾，并且含计数词 digg、like、comment、reply、subcomment、share、collect、favorite、fav、play、view、read、fans、follower、following、follow、total、page、size、item、photo、note、work、video、post、aweme、interact 之一（不含 qq、wechat、wx、phone、tel、card 等），值 0 ≤ v < 10^9；时间键——time、timestamp、date、ts、*_at，值在 10^9–2×10^12 之间；状态键——status 或含 status 的键、has_*、is_*、can_*，以及确切的 code、status_code、error_code、err_code、errcode、err_no、errno、result、ret、result_code、ret_code、success（不认 postal_code、verify_code 这类），|值| < 10^7；结构键下的数字 |值| < 10^6。像手机号的数字一律换掉。【其他】键名含 birth、born 的（生日）字符串和数字都换；布尔、null 原样；含 8 位以上连续数字的键名（去掉分隔符后看，含手机号）换成 <key len=N>。请求参数 params 按同样规则处理；error 只留长度。",
+ "requests": [
+  {
+   "request": {
+    "method": "GET",
+    "path": "/x/v2/reply/up/fulllist",
+    "params": {
+     "order": "<text len=1>",
+     "filter": "<text len=2>",
+     "type": "1",
+     "bvid": "<text len=0>",
+     "pn": "<text len=1>",
+     "ps": "<text len=2>",
+     "charge_plus_filter": "<text len=5>",
+     "x-bili-device-req-json": "<text len=70>",
+     "x-bili-locale-json": "<text len=71>"
+    }
+   },
+   "status": 200,
+   "body": {
+    "code": 0,
+    "message": "<text len=2>",
+    "ttl": 1,
+    "data": {
+     "page": {
+      "num": 1,
+      "size": 11,
+      "total": 0
+     },
+     "list": null,
+     "always_translate": false
+    }
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/x/web/archives",
+    "params": {
+     "x-bili-device-req-json": "<text len=70>",
+     "x-bili-locale-json": "<text len=71>",
+     "status": "<text len=25>",
+     "pn": "<text len=1>",
+     "ps": "<text len=2>",
+     "coop": "<text len=1>",
+     "interactive": "<text len=1>",
+     "client_type": "<text len=1>"
+    }
+   },
+   "status": 200,
+   "body": {
+    "code": 0,
+    "message": "<text len=2>",
+    "ttl": 1,
+    "data": {
+     "class": {
+      "pubed": 1,
+      "not_pubed": 1,
+      "is_pubing": 0
+     },
+     "apply_count": {
+      "neglected": 1,
+      "pending": 1,
+      "processed": 1,
+      "expired": 1
+     },
+     "type": [
+      {
+       "tid": 1,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 1,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 1,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 11,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 1,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 11,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=3>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 11,
+       "name": "<text len=3>",
+       "count": 1
+      },
+      {
+       "tid": 11,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=3>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      },
+      {
+       "tid": 111,
+       "name": "<text len=2>",
+       "count": 1
+      }
+     ],
+     "archives": null,
+     "arc_audits": null,
+     "page": {
+      "pn": 1,
+      "ps": 11,
+      "count": 1
+     },
+     "tip": "<text len=0>",
+     "interact_test": false,
+     "rich_tip": null,
+     "copyright_banner": null,
+     "play_type": 1,
+     "show_process_detail": false,
+     "have_cross_arc": false
+    }
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/x/polymer/web-dynamic/v1/feed/space",
+    "params": {
+     "offset": "<text len=0>",
+     "host_mid": "<text len=10>",
+     "timezone_offset": "<text len=3>",
+     "platform": "<text len=3>",
+     "features": "<text len=246>",
+     "web_location": "<text len=8>",
+     "dm_img_list": "<text len=2>",
+     "dm_img_str": "<text len=46>",
+     "dm_cover_img_str": "<text len=154>",
+     "dm_img_inter": "<text len=49>",
+     "x-bili-locale-json": "<text len=71>",
+     "x-bili-device-req-json": "<text len=71>",
+     "w_rid": "<text len=32>",
+     "wts": "<text len=10>"
+    }
+   },
+   "status": 200,
+   "body": {
+    "code": 0,
+    "message": "<text len=1>",
+    "data": {
+     "update_num": "<text len=1>",
+     "update_baseline": "<text len=0>",
+     "offset": "<text len=0>",
+     "has_more": false,
+     "total": "<text len=1>",
+     "items": [
+      {
+       "id_str": "<text len=19>",
+       "type": "<text len=20>",
+       "basic": {
+        "rid_str": "<text len=19>",
+        "comment_type": 17,
+        "comment_id_str": "<text len=19>",
+        "like_icon": {
+         "id": "1",
+         "start_url": "<text len=0>",
+         "action_url": "<text len=0>",
+         "end_url": "<text len=0>"
+        },
+        "in_audit": false,
+        "is_only_fans": false,
+        "editable": false,
+        "open_app_extra": "<text len=0>",
+        "jump_url": "<text len=0>",
+        "aigc": false
+       },
+       "visible": true,
+       "modules": {
+        "module_tag": null,
+        "module_author": {
+         "type": "<text len=18>",
+         "avatar": {
+          "container_size": {
+           "width": 1.0,
+           "height": 1.0
+          },
+          "layers": [],
+          "fallback_layers": {
+           "group_id": "",
+           "layers": [
+            {
+             "layer_id": "",
+             "visible": true,
+             "general_spec": {
+              "pos_spec": {
+               "coordinate_pos": 1,
+               "axis_x": 1.0,
+               "axis_y": 1.0
+              },
+              "size_spec": {
+               "width": 1,
+               "height": 1
+              },
+              "render_spec": {
+               "opacity": 1
+              }
+             },
+             "layer_config": {
+              "tags": {
+               "AVATAR_LAYER": {
+                "config_type": 1
+               },
+               "GENERAL_CFG": {
+                "config_type": 1,
+                "general_config": {
+                 "web_css_style": {
+                  "borderRadius": "<text len=3>"
+                 }
+                }
+               }
+              },
+              "is_critical": true,
+              "allow_over_paint": false,
+              "layer_mask": null
+             },
+             "resource": {
+              "res_type": 1,
+              "res_image": {
+               "image_src": {
+                "src_type": 1,
+                "placeholder": 1,
+                "remote": {
+                 "url": "<url>",
+                 "bfs_style": "<text len=19>"
+                }
+               }
+              }
+             }
+            },
+            {
+             "layer_id": "",
+             "visible": true,
+             "general_spec": {
+              "pos_spec": {
+               "coordinate_pos": 1,
+               "axis_x": 1.0,
+               "axis_y": 1.0
+              },
+              "size_spec": {
+               "width": 1.0,
+               "height": 1.0
+              },
+              "render_spec": {
+               "opacity": 1
+              }
+             },
+             "layer_config": {
+              "tags": {
+               "GENERAL_CFG": {
+                "config_type": 1,
+                "general_config": {
+                 "web_css_style": {
+                  "background-color": "<text len=10>",
+                  "border": "<text len=20>",
+                  "borderRadius": "<text len=3>",
+                  "boxSizing": "<text len=10>"
+                 }
+                }
+               },
+               "ICON_LAYER": {
+                "config_type": 1
+               }
+              },
+              "is_critical": false,
+              "allow_over_paint": false,
+              "layer_mask": null
+             },
+             "resource": {
+              "res_type": 1,
+              "res_image": {
+               "image_src": {
+                "src_type": 1,
+                "placeholder": 1,
+                "local": 1
+               }
+              }
+             }
+            }
+           ],
+           "group_mask": null,
+           "is_critical_group": true
+          },
+          "mid": "<text len=10>"
+         },
+         "face": "<url>",
+         "face_nft": false,
+         "nft_info": null,
+         "name": "<text len=6>",
+         "name_render": null,
+         "label": "<text len=0>",
+         "mid": 1111111111,
+         "jump_url": "<url>",
+         "following": false,
+         "pub_ts": "<text len=10>",
+         "pub_time": "<text len=5>",
+         "pub_action": "<text len=0>",
+         "pub_location_text": "<text len=0>",
+         "pendant": {
+          "pid": 1,
+          "name": "<text len=0>",
+          "image": "<text len=0>",
+          "expire": "<text len=1>",
+          "image_enhance": "<text len=0>",
+          "image_enhance_frame": "<text len=0>",
+          "n_pid": "<text len=1>"
+         },
+         "vip": {
+          "type": 2,
+          "status": 1,
+          "due_date": "<text len=13>",
+          "vip_pay_type": 1,
+          "theme_type": 1,
+          "label": {
+           "path": "<url>",
+           "text": "<text len=5>",
+           "label_theme": "<text len=10>",
+           "text_color": "<text len=7>",
+           "bg_style": 1,
+           "bg_color": "<text len=7>",
+           "border_color": "<text len=0>",
+           "use_img_label": true,
+           "img_label_uri_hans": "<text len=0>",
+           "img_label_uri_hant": "<text len=0>",
+           "img_label_uri_hans_static": "<url>",
+           "img_label_uri_hant_static": "<url>"
+          },
+          "avatar_subscript": 1,
+          "nickname_color": "<text len=7>",
+          "role": "<text len=1>",
+          "avatar_subscript_url": "<text len=0>",
+          "tv_vip_status": 0,
+          "tv_vip_pay_type": 1,
+          "tv_due_date": "<text len=1>",
+          "avatar_icon": {
+           "icon_type": 1,
+           "icon_resource": {
+            "type": 0,
+            "url": "<text len=0>"
+           }
+          }
+         },
+         "official_verify": {
+          "type": -1,
+          "desc": "<text len=0>"
+         },
+         "decorate": null,
+         "decoration_card": null,
+         "is_top": false,
+         "icon_badge": null,
+         "views_text": "<text len=0>",
+         "official": null,
+         "more": null,
+         "decorate_card": null,
+         "identity_badges": []
+        },
+        "module_more": {
+         "rcmd_text": "<text len=0>",
+         "three_point_items": [
+          {
+           "label": "<text len=2>",
+           "type": "<text len=15>",
+           "params": {
+            "dynamic_id": "1111111111111111111",
+            "status": false
+           },
+           "modal": null,
+           "jump_url": "<text len=0>"
+          },
+          {
+           "label": "<text len=2>",
+           "type": "<text len=18>",
+           "params": {
+            "dyn_id_str": "<text len=19>",
+            "dyn_type": 1,
+            "rid_str": "<text len=19>"
+           },
+           "modal": {
+            "title": "<text len=7>",
+            "content": "<text len=16>",
+            "confirm": "<text len=4>",
+            "cancel": "<text len=2>"
+           },
+           "jump_url": "<text len=0>"
+          }
+         ]
+        },
+        "module_dispute": null,
+        "module_dynamic": {
+         "topic": null,
+         "desc": {
+          "text": "<text len=46>",
+          "rich_text_nodes": [
+           {
+            "text": "<text len=6>",
+            "orig_text": "<text len=6>",
+            "type": "<text len=24>",
+            "jump_url": "<text len=0>",
+            "icon_url": "<text len=0>",
+            "icon_name": "<text len=0>",
+            "rid": "<text len=0>",
+            "emoji": null,
+            "goods": null,
+            "style": null,
+            "pics": [],
+            "video": null
+           },
+           {
+            "text": "<text len=17>",
+            "orig_text": "<text len=17>",
+            "type": "<text len=24>",
+            "jump_url": "<url>",
+            "icon_url": "<text len=0>",
+            "icon_name": "<text len=0>",
+            "rid": "<text len=8>",
+            "emoji": null,
+            "goods": null,
+            "style": null,
+            "pics": [],
+            "video": null
+           },
+           {
+            "text": "<text len=23>",
+            "orig_text": "<text len=23>",
+            "type": "<text len=24>",
+            "jump_url": "<text len=0>",
+            "icon_url": "<text len=0>",
+            "icon_name": "<text len=0>",
+            "rid": "<text len=0>",
+            "emoji": null,
+            "goods": null,
+            "style": null,
+            "pics": [],
+            "video": null
+           }
+          ],
+          "paragraphs": [],
+          "has_more": false
+         },
+         "major": null,
+         "additional": {
+          "type": "<text len=20>",
+          "goods": null,
+          "vote": {
+           "vote_id": "11111111",
+           "choice_cnt": "<text len=1>",
+           "default_share": "<text len=1>",
+           "title": "<text len=16>",
+           "desc": "<text len=7>",
+           "end_time": "<text len=10>",
+           "join_num": "<text len=4>",
+           "status": "4",
+           "type": "0",
+           "uid": "11111111",
+           "jump_url": "<text len=0>",
+           "button": {
+            "type": 1,
+            "jump_style": {
+             "icon_url": "<text len=0>",
+             "text": "<text len=2>",
+             "interactive": null,
+             "bg_style": 1,
+             "toast": "<text len=0>",
+             "disable": 1
+            },
+            "jump_url": "<url>",
+            "check": null,
+            "uncheck": null,
+            "status": 0,
+            "click_type": 1
+           },
+           "upower_action_state": 1,
+           "upower_level": "<text len=1>"
+          },
+          "common": null,
+          "match": null,
+          "ugc": null,
+          "reserve": null,
+          "upower_lottery": null
+         }
+        },
+        "module_extend": null,
+        "module_stat": {
+         "forward": {
+          "status": false,
+          "count": 1,
+          "forbidden": false,
+          "disabled": false,
+          "silent": false,
+          "hidden": false
+         },
+         "comment": {
+          "status": false,
+          "count": 1,
+          "forbidden": false,
+          "disabled": false,
+          "silent": false,
+          "hidden": false
+         },
+         "like": {
+          "status": false,
+          "count": 1,
+          "forbidden": false,
+          "disabled": false,
+          "silent": false,
+          "hidden": false
+         },
+         "coin": null,
+         "favorite": null
+        },
+        "module_interaction": null,
+        "module_share_info": null,
+        "module_fold": null
+       },
+       "orig": {
+        "id_str": "<text len=1>",
+        "type": "<text len=17>",
+        "basic": {
+         "rid_str": "<text len=0>",
+         "comment_type": 0,
+         "comment_id_str": "<text len=0>",
+         "like_icon": null,
+         "in_audit": false,
+         "is_only_fans": false,
+         "editable": false,
+         "open_app_extra": "<text len=0>",
+         "jump_url": "<text len=0>",
+         "aigc": false
+        },
+        "visible": true,
+        "modules": {
+         "module_tag": null,
+         "module_author": {
+          "type": "<text len=18>",
+          "avatar": null,
+          "face": "<text len=0>",
+          "face_nft": false,
+          "nft_info": null,
+          "name": "<text len=0>",
+          "name_render": null,
+          "label": "<text len=0>",
+          "mid": 1,
+          "jump_url": "<text len=0>",
+          "following": null,
+          "pub_ts": "<text len=1>",
+          "pub_time": "<text len=0>",
+          "pub_action": "<text len=0>",
+          "pub_location_text": "<text len=0>",
+          "pendant": null,
+          "vip": null,
+          "official_verify": null,
+          "decorate": null,
+          "decoration_card": null,
+          "is_top": false,
+          "icon_badge": null,
+          "views_text": "<text len=0>",
+          "official": null,
+          "more": null,
+          "decorate_card": null,
+          "identity_badges": []
+         },
+         "module_more": null,
+         "module_dispute": null,
+         "module_dynamic": {
+          "topic": null,
+          "desc": null,
+          "major": {
+           "type": "<text len=15>",
+           "none": {
+            "tips": "<text len=6>"
+           },
+           "blocked": null,
+           "archive": null,
+           "pgc": null,
+           "courses": null,
+           "draw": null,
+           "article": null,
+           "music": null,
+           "common": null,
+           "upower_common": null,
+           "live": null,
+           "live_rcmd": null,
+           "medialist": null,
+           "subscription": null,
+           "ugc_season": null,
+           "subscription_new": null,
+           "opus": null
+          },
+          "additional": null
+         },
+         "module_extend": null,
+         "module_stat": null,
+         "module_interaction": null,
+         "module_share_info": null,
+         "module_fold": null
+        },
+        "orig": null
+       }
+      }
+     ]
+    },
+    "ttl": 1
+   }
+  }
+ ]
+}

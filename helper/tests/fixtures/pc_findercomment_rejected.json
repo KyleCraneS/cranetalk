@@ -1,0 +1,12 @@
+{
+  "_note": "推测样例（发评论接口真机还没验证过）：接口层成功（err_msg 含 :ok、ret=0），但业务层 BaseResponse.Ret 非 0，表示服务器明确没有接受这条评论。",
+  "cgi": "pc_findercomment",
+  "cgi_cmdid": 4062,
+  "page": "/web/pages/feed",
+  "req": {},
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": -4011, "ErrMsg": {"String": "测试拒绝原因"}}
+  }
+}

@@ -1,0 +1,88 @@
+# 视频号评论助手 配置文件
+#
+# 这里是初始值。回复模式、发送节奏、关键词等也可以在网页的「设置」和「话术」里改，
+# 网页里改过的值优先。[ai] 和 [web] 只能在这里改，改完要重新启动。
+
+[sync]
+max_posts = 20              # 每次检查最近几个作品
+max_comment_age_days = 0    # 0 = 不限天数；填数字则更早的评论不自动回
+
+[filter]
+min_length = 2              # 去掉表情后少于几个字就忽略
+# 评论里出现这些词就不自动回，转给人处理
+flag_keywords = ["投诉", "举报", "退款", "骗", "假货", "律师", "起诉", "微信", "加我", "电话", "私聊"]
+
+[leads]
+# 评论里出现这些词就标为线索
+intent_keywords = ["怎么买", "哪里买", "多少钱", "价格", "报价", "怎么联系", "联系方式", "合作", "加盟", "代理", "团购", "批发"]
+
+[reply]
+mode = "delay"              # review = 你确认后才发；delay = 延迟一段时间自动发；auto = 拟好就发
+delay_minutes = 10          # delay 模式下等几分钟再发，这段时间可以修改
+max_chars = 60              # 回复字数上限
+persona = "你是这个视频号的运营者本人，语气亲切自然、口语化，像真人在回复粉丝。"
+banned_words = ["加微信", "私聊", "保证", "绝对", "稳赚", "包赚", "全网最", "第一名"]
+auto_ratio = 100            # 自动回复比例（%）。低于 100 时一部分普通评论不自动回
+min_plays = 0               # 作品播放量低于这个数时，评论先不自动回
+# 没有连接 AI、也没有快捷回复时，从这里随机挑一句
+fallback_templates = ["感谢支持～", "谢谢你的留言！", "收到，感谢关注～", "谢谢喜欢，会继续更新的"]
+
+[ai]
+provider = "openai"         # anthropic / openai（任何 OpenAI 兼容接口，如 DeepSeek、豆包、Ollama、vLLM）/ none
+model = "your-model-name"     # 换成你用的模型名
+base_url = "http://127.0.0.1:8000/v1"   # 换成你自己的地址；留空用官方地址；OpenAI 兼容接口填到 /v1 为止
+api_key_env = "SPH_AI_API_KEY"   # 密钥放在这个环境变量里，不写进文件
+disable_thinking = true     # Qwen3 这类会先「思考」的模型，关掉思考直接回答
+max_tokens = 800
+
+[limits]
+min_delay_sec = 20          # 自动发送时，每条之间的随机间隔
+max_delay_sec = 60
+per_hour = 20
+per_day = 100               # 没有静默时段：号有效就全天收、全天发
+
+[blogger]
+per_day = 20                # 每台电脑每天最多评论几条（建议 20 条以内，没有上限；「立即发送」也受它限制）
+per_hour = 6                # 每小时最多几条（建议 6 条以内，没有上限）
+gap_min_sec = 180           # 两条评论之间的随机间隔（建议最短 180 秒以上，没有下限）
+gap_max_sec = 600           # 建议最长 600 秒，没有上限，但不能比最短间隔短
+# 评论博主没有静默时段（全天都会评论、读视频、看主页）
+scan_minutes = 45           # 每个博主每隔几分钟看一次主页（最短 15）
+comment_max_len = 50        # AI 写的评论最长几个字，标点符号不算（硬上限 200）
+ai_per_hour = 30            # 每小时最多让 AI 写几条
+
+[notify]
+webhook_url = ""            # 企业微信、飞书或钉钉群机器人的地址；留空不发通知
+
+[run]
+interval_seconds = 15       # 每隔几秒同步一次评论（改成 15 秒：新评论接近实时；被风控时调大到 60–300）
+keepalive_seconds = 120     # 每隔多少秒向视频号后台发一次保活请求；0 表示不发
+
+[web]
+host = "127.0.0.1"          # 目前只支持本机访问
+port = 8787
+
+# ---- 多账号平台（部署到服务器时才需要改）----
+
+[db]
+backend = "sqlite"          # sqlite = 本机文件；mysql = MySQL（例如云数据库，正式环境）
+# table_prefix = ""         # 表名前缀；本机 SQLite 不加（留空）
+#
+# 改用 MySQL 时：表放在 现有的共用库 shared_db 里，表名一律加前缀，程序只碰自己前缀的表。
+# 只允许两种组合：shared_db ＋ "sph_"（正式，只有设了 SPH_PRODUCTION=1 的服务器程序能连）、shared_db ＋ "sph_test_"（本机测试）。
+# backend = "mysql"
+# host = "<RDS 内网或公网地址，例如 rm-example.mysql.rds.aliyuncs.com>"
+# port = 3306
+# user = "example_user"
+# database = "shared_db"
+# table_prefix = "sph_test_"   # 本机测试用 sph_test_；服务器上是 sph_
+# password_file = "data/secrets/db_password.dpapi"   # 密码用 Windows DPAPI 加密后放在这个文件里，不写进配置
+#
+# （旧的专用库 sph_reply / sph_reply_test 不加前缀也还能连，留给日后迁移；sph_reply 同样要 SPH_PRODUCTION=1。）
+
+# [secrets]
+# key_file = "data/secrets/session.key"     # 加密登录凭证用的密钥文件，丢了就要重新扫码
+
+# [auth]
+# bootstrap_file = "data/secrets/admin.dpapi"   # 首个管理员的初始密码（加密文件）
+# session_days = 14                              # 登录后多少天不用重新登录

@@ -1,0 +1,90 @@
+{
+ "platform": "douyin",
+ "captured": "2026-11-12",
+ "note": "真实响应去敏后的样本（sph-reply platform-probe 采集）。只有键名、类型、结构、列表长度是真的，值大多是占位。【字符串】一律换成 <text len=N>（N 是原长度），网址换成 <url>；例外只有两种：① 不透明 id 类键（id、*_id、*Id、*ID、uid、sec_uid、cid、token、xsec_token、cursor、pcursor、*cursor、pcursorV2）只保留长度和字符类别（NFKC 归一后 ASCII 数字→1、ASCII 字母→a，- _ . = / + @ : ~ 照留，其余字符→x；像手机号的换成 <phone>）；但键名（转小写）含 nick、name、wechat、weixin、wx、qq、email、mail、phone、mobile、unique、kwai、account、alias、handle，或有 red、tel、short 这个词的（例如 unique_id、red_id、kwaiId、short_id），是使用者自己取的账号名，照样 <text len=N>，形状也不留；② 结构键（type、status、media_type、aweme_type、note_type、content_type、comment_type、level、label_type）下 16 字以内、只含小写字母数字下划线的值原样，其中纯数字串只放行 6 位以内（更长的像手机号→<phone>，否则 <text>）。【数字】只有这几种原样，其余都换成同位数的 1…1（负号保留，小数按整数部分）：计数键——键名（转小写、去掉分隔符）以 count、cnt、num、total 结尾，并且含计数词 digg、like、comment、reply、subcomment、share、collect、favorite、fav、play、view、read、fans、follower、following、follow、total、page、size、item、photo、note、work、video、post、aweme、interact 之一（不含 qq、wechat、wx、phone、tel、card 等），值 0 ≤ v < 10^9；时间键——time、timestamp、date、ts、*_at，值在 10^9–2×10^12 之间；状态键——status 或含 status 的键、has_*、is_*、can_*，以及确切的 code、status_code、error_code、err_code、errcode、err_no、errno、result、ret、result_code、ret_code、success（不认 postal_code、verify_code 这类），|值| < 10^7；结构键下的数字 |值| < 10^6。像手机号的数字一律换掉。【其他】键名含 birth、born 的（生日）字符串和数字都换；布尔、null 原样；含 8 位以上连续数字的键名（去掉分隔符后看，含手机号）换成 <key len=N>。请求参数 params 按同样规则处理；error 只留长度。",
+ "requests": [
+  {
+   "request": {
+    "method": "GET",
+    "path": "/aweme/v1/creator/comment/list/",
+    "params": {
+     "cursor": "1",
+     "count": "<text len=2>",
+     "item_id": "@aa1a1aaaa111aaaa11/aa111aaaaaaaaaaaaa1aaa1aaaaaaaa1aaaa1aaa11aa1aaaaa1+aaaaaaaaaaaaaaa==",
+     "sort": "<text len=4>",
+     "aid": "<text len=4>"
+    }
+   },
+   "status": 200,
+   "body": {
+    "comment_info_list": [
+     {
+      "comment_id": "@aa1a1aaaa111aaaa11/aa111aa1aaaaaaa1aaaaaaaaaaaaaaa1aaaa1aaa11aa1aaa1aaaaaaaaaaaaa11aaa==",
+      "create_time": "<text len=10>",
+      "digg_count": "<text len=1>",
+      "followed": false,
+      "following": false,
+      "image_list": [
+       {
+        "height": 111,
+        "uri": "<text len=52>",
+        "url_list": [
+         "<url>",
+         "<url>",
+         "<url>"
+        ],
+        "width": 111
+       }
+      ],
+      "is_author": false,
+      "level": 1,
+      "reply_count": "<text len=1>",
+      "reply_to_user_info": {
+       "avatar_url": "<text len=0>",
+       "screen_name": "<text len=0>",
+       "user_id": "@aa1a1aaaa111aaaa11/aa1aaaaaaaaaaaaaaaaaaa1aa+a11aaa1a1+aaaaa1a1a"
+      },
+      "status": 1,
+      "text": "<text len=7>",
+      "user_bury": false,
+      "user_digg": false,
+      "user_info": {
+       "avatar_url": "<url>",
+       "screen_name": "<text len=1>",
+       "user_id": "@aa1a1aaaa111aaaa11/aa1a+aaaaaa11aa1aa1aaaa1a1a11aaaa1aaaaaa1aaaa"
+      }
+     }
+    ],
+    "cursor": 1,
+    "extra": {
+     "now": 1111111111111
+    },
+    "has_more": false,
+    "has_vcd_filter": false,
+    "status_code": 0,
+    "status_msg": "<text len=0>",
+    "total_count": 1
+   }
+  },
+  {
+   "request": {
+    "method": "GET",
+    "path": "/aweme/v1/creator/comment/reply/list",
+    "params": {
+     "cursor": "1",
+     "count": "<text len=2>",
+     "comment_id": "@aa1a1aaaa111aaaa11/aa111aa1aaaaaaa1aaaaaaaaaaaaaaa1aaaa1aaa11aa1aaa1aaaaaaaaaaaaa11aaa==",
+     "aid": "<text len=4>"
+    }
+   },
+   "status": 200,
+   "body": {
+    "extra": {
+     "now": 1111111111111
+    },
+    "status_code": 4,
+    "status_msg": "<text len=10>"
+   }
+  }
+ ]
+}

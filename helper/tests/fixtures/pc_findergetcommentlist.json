@@ -1,0 +1,69 @@
+{
+  "_note": "脱敏样例：字段结构取自 2026-11-12 真机探查（评论列表第一页）。createtime 是字符串形式的 10 位秒。第二条是「自己」发的评论，用来测回读核对。用户名、昵称、文字、编号全部是假的。",
+  "cgi": "pc_findergetcommentlist",
+  "cgi_cmdid": 10753,
+  "page": "/web/pages/feed",
+  "req": {
+    "direction": 2,
+    "enter_session_id": "1794441600123",
+    "finder_basereq": {
+      "ctx_info": {
+        "client_report_buff": "fake_report_buff_0002",
+        "context_id": "00000000-0000-4000-8000-000000000002_1794441600000000005"
+      },
+      "object_base_infos": [{"session_buffer": "fake_session_buffer_0002"}],
+      "scene": 140
+    },
+    "identity_scene": 2,
+    "object_id": "14000000000000000002",
+    "object_nonce_id": "fake_nonce_0002",
+    "pc_device_type": 37
+  },
+  "err_msg": "h5ExtTransfer:ok",
+  "jsapi_ret": 0,
+  "resp": {
+    "BaseResponse": {"Ret": 0, "ErrMsg": {"String": ""}},
+    "comment_info": [
+      {
+        "username": "v2_fake_user1@finder",
+        "nickname": "测试用户",
+        "content": "测试评论一",
+        "comment_id": "15000000000000000001",
+        "reply_comment_id": "0",
+        "level_two_comment": [
+          {
+            "username": "v2_fake_blogger@finder",
+            "nickname": "测试博主",
+            "content": "测试回复",
+            "comment_id": "15000000000000000003",
+            "reply_comment_id": "15000000000000000001",
+            "level_two_comment": [],
+            "createtime": "1794440500"
+          }
+        ],
+        "createtime": "1794440000",
+        "like_count": 3,
+        "expand_comment_count": 1,
+        "author_contact": {"username": "v2_fake_user1@finder", "nickname": "测试用户"},
+        "content_type": 0
+      },
+      {
+        "username": "v2_fake_self@finder",
+        "nickname": "测试自己",
+        "content": "测试评论 写得真好",
+        "comment_id": "15000000000000000002",
+        "reply_comment_id": "0",
+        "level_two_comment": [],
+        "createtime": "1794445200",
+        "like_count": 0,
+        "expand_comment_count": 0,
+        "author_contact": {"username": "v2_fake_self@finder", "nickname": "测试自己"},
+        "content_type": 0
+      }
+    ],
+    "count_info": {"comment_count": 3, "like_count": 12, "forward_count": 0, "fav_count": 0},
+    "last_buffer": "fake_commentlist_last_buffer",
+    "up_continue_flag": 0,
+    "down_continue_flag": 0
+  }
+}

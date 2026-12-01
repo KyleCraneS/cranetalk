@@ -1,0 +1,661 @@
+{
+ "_说明": "小黑盒评论里的表情码 → 小黑盒自己的表情图。2026-11-18 夜里在公开帖子页上读页面自己取的 /bbs/app/api/emojis/list 整理（4 组：cube、heygirl、grandemoji、bigemoji，共 164 个）；码＝[组名_表情名]。design/build_emoji.py 读这个文件，不联网。",
+ "emojis": [
+  {
+   "code": "[cube_鬼斩客]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_193.png"
+  },
+  {
+   "code": "[cube_预言]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_192.png"
+  },
+  {
+   "code": "[cube_抱拳]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_191.png"
+  },
+  {
+   "code": "[cube_星乐蒂]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_186.png"
+  },
+  {
+   "code": "[cube_鳄鱼]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_185.png"
+  },
+  {
+   "code": "[cube_傲娇助手]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_183.png"
+  },
+  {
+   "code": "[cube_露莉亚]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_182.png"
+  },
+  {
+   "code": "[cube_灵光一闪]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_181.png"
+  },
+  {
+   "code": "[cube_认真记录]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_184.png"
+  },
+  {
+   "code": "[cube_摘墨镜]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_104.png"
+  },
+  {
+   "code": "[cube_喜欢]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_14.png"
+  },
+  {
+   "code": "[cube_哭泣]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_11.png"
+  },
+  {
+   "code": "[cube_滑稽]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_34.png"
+  },
+  {
+   "code": "[cube_感动]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_24.png"
+  },
+  {
+   "code": "[cube_捂脸哭]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_22.png"
+  },
+  {
+   "code": "[cube_doge]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_13.png"
+  },
+  {
+   "code": "[cube_惊讶]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_16.png"
+  },
+  {
+   "code": "[cube_窝囊]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_101.png"
+  },
+  {
+   "code": "[cube_乖]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_31.png"
+  },
+  {
+   "code": "[cube_笑cry]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_32.png"
+  },
+  {
+   "code": "[cube_开心]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_21.png"
+  },
+  {
+   "code": "[cube_微笑]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_62.png"
+  },
+  {
+   "code": "[cube_欧润吉]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_134.png"
+  },
+  {
+   "code": "[cube_摸摸头]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_102.png"
+  },
+  {
+   "code": "[cube_悟空]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_105.png"
+  },
+  {
+   "code": "[cube_电牛]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_103.png"
+  },
+  {
+   "code": "[cube_委屈]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_25.png"
+  },
+  {
+   "code": "[cube_僵尸]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_95.png"
+  },
+  {
+   "code": "[cube_打脸]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_51.png"
+  },
+  {
+   "code": "[cube_小鸡]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_96.png"
+  },
+  {
+   "code": "[cube_并不简单]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_26.png"
+  },
+  {
+   "code": "[cube_沧桑]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_35.png"
+  },
+  {
+   "code": "[cube_超人]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_94.png"
+  },
+  {
+   "code": "[cube_酷]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_12.png"
+  },
+  {
+   "code": "[cube_黑人问号]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_15-1.png"
+  },
+  {
+   "code": "[cube_赞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_41.png"
+  },
+  {
+   "code": "[cube_喷水]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_46.png"
+  },
+  {
+   "code": "[cube_生气]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_53.png"
+  },
+  {
+   "code": "[cube_闭嘴]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_55.png"
+  },
+  {
+   "code": "[cube_晕]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_23.png"
+  },
+  {
+   "code": "[cube_比心]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_82.png"
+  },
+  {
+   "code": "[cube_握草]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_85.png"
+  },
+  {
+   "code": "[cube_怒]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_33.png"
+  },
+  {
+   "code": "[cube_加油]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_44.png"
+  },
+  {
+   "code": "[cube_上学-乐]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_91.png"
+  },
+  {
+   "code": "[cube_炒菜]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_174.png"
+  },
+  {
+   "code": "[cube_汗]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_64.png"
+  },
+  {
+   "code": "[cube_嬉水女王]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_112.png"
+  },
+  {
+   "code": "[cube_凄凉]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_36.png"
+  },
+  {
+   "code": "[cube_wota]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_83.png"
+  },
+  {
+   "code": "[cube_摊手]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_45.png"
+  },
+  {
+   "code": "[cube_哇]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_63.png"
+  },
+  {
+   "code": "[cube_吐]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_56.png"
+  },
+  {
+   "code": "[cube_困]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_54.png"
+  },
+  {
+   "code": "[cube_吃鸡啦]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_115.png"
+  },
+  {
+   "code": "[cube_鹅]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_84.png"
+  },
+  {
+   "code": "[cube_叹气]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_43.png"
+  },
+  {
+   "code": "[cube_害羞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_146.png"
+  },
+  {
+   "code": "[cube_吃瓜]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_151.png"
+  },
+  {
+   "code": "[cube_比耶]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_154.png"
+  },
+  {
+   "code": "[cube_良民]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_111.png"
+  },
+  {
+   "code": "[cube_鸡毙你]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_116.png"
+  },
+  {
+   "code": "[cube_吓]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_65.png"
+  },
+  {
+   "code": "[cube_菜doge]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_152.png"
+  },
+  {
+   "code": "[cube_浪人砍一刀]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_114.png"
+  },
+  {
+   "code": "[cube_学习]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_42.png"
+  },
+  {
+   "code": "[cube_庆祝-圣诞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_74.png"
+  },
+  {
+   "code": "[cube_这是什么鸟]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_86.png"
+  },
+  {
+   "code": "[cube_庆祝]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_73.png"
+  },
+  {
+   "code": "[cube_上学-丧]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_92.png"
+  },
+  {
+   "code": "[cube_柠檬]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_153.png"
+  },
+  {
+   "code": "[cube_马年吉祥]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_172.png"
+  },
+  {
+   "code": "[cube_洛的点赞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_176.png"
+  },
+  {
+   "code": "[cube_咕咕]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_61.png"
+  },
+  {
+   "code": "[cube_猛男微笑]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_136.png"
+  },
+  {
+   "code": "[cube_来财]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_142.png"
+  },
+  {
+   "code": "[cube_喜+1]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_144.png"
+  },
+  {
+   "code": "[cube_点赞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_163.png"
+  },
+  {
+   "code": "[cube_剑星伊芙]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_133.png"
+  },
+  {
+   "code": "[cube_太酷啦]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_125.png"
+  },
+  {
+   "code": "[cube_你懂我]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_75.png"
+  },
+  {
+   "code": "[cube_玫瑰]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_156.png"
+  },
+  {
+   "code": "[cube_我懂你]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_76.png"
+  },
+  {
+   "code": "[cube_睡觉]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_66.png"
+  },
+  {
+   "code": "[cube_爱心]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_155.png"
+  },
+  {
+   "code": "[cube_我方了]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_143.png"
+  },
+  {
+   "code": "[cube_毁灭战士]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_131.png"
+  },
+  {
+   "code": "[cube_剑星渡鸦]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_135.png"
+  },
+  {
+   "code": "[cube_时间旅者]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_141.png"
+  },
+  {
+   "code": "[cube_P的谎言]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_132.png"
+  },
+  {
+   "code": "[cube_盒十]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_164.png"
+  },
+  {
+   "code": "[cube_山姆无奈]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_175.png"
+  },
+  {
+   "code": "[cube_2025]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_113.png"
+  },
+  {
+   "code": "[cube_打咩]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_93.png"
+  },
+  {
+   "code": "[cube_吹口哨]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_123.png"
+  },
+  {
+   "code": "[cube_蛋糕]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_126.png"
+  },
+  {
+   "code": "[cube_2026]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_145.png"
+  },
+  {
+   "code": "[cube_H币]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_52.png"
+  },
+  {
+   "code": "[cube_圣诞树]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_72.png"
+  },
+  {
+   "code": "[cube_+1]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_161.png"
+  },
+  {
+   "code": "[cube_耶]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_165.png"
+  },
+  {
+   "code": "[cube_鼓掌]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_166.png"
+  },
+  {
+   "code": "[cube_红包]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_173.png"
+  },
+  {
+   "code": "[cube_碰拳]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_171.png"
+  },
+  {
+   "code": "[cube_-1]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_162.png"
+  },
+  {
+   "code": "[cube_2023]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_71.png"
+  },
+  {
+   "code": "[cube_阳]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_81.png"
+  },
+  {
+   "code": "[cube_2024]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/cube_106.png"
+  },
+  {
+   "code": "[heygirl_诶嘿]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_11.png"
+  },
+  {
+   "code": "[heygirl_哭]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_12.png"
+  },
+  {
+   "code": "[heygirl_白嫖怪]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_13.png"
+  },
+  {
+   "code": "[heygirl_疑问]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_14.png"
+  },
+  {
+   "code": "[heygirl_痴]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_15.png"
+  },
+  {
+   "code": "[heygirl_喜欢]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_16.png"
+  },
+  {
+   "code": "[heygirl_捏脸]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_21.png"
+  },
+  {
+   "code": "[heygirl_害羞]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_22.png"
+  },
+  {
+   "code": "[heygirl_苦酒入喉]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_23.png"
+  },
+  {
+   "code": "[heygirl_秃]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_24.png"
+  },
+  {
+   "code": "[heygirl_rua!]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_25.png"
+  },
+  {
+   "code": "[heygirl_吃瓜]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_26.png"
+  },
+  {
+   "code": "[heygirl_无语]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_32.png"
+  },
+  {
+   "code": "[heygirl_喝奶茶]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_43.png"
+  },
+  {
+   "code": "[heygirl_哈哈]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_36.png"
+  },
+  {
+   "code": "[heygirl_滑稽]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_41.png"
+  },
+  {
+   "code": "[heygirl_开可乐]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_35.png"
+  },
+  {
+   "code": "[heygirl_偷看]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_42.png"
+  },
+  {
+   "code": "[heygirl_挨刀]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_46.png"
+  },
+  {
+   "code": "[heygirl_记下来]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_45.png"
+  },
+  {
+   "code": "[heygirl_惊]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_44.png"
+  },
+  {
+   "code": "[heygirl_这…]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_33.png"
+  },
+  {
+   "code": "[heygirl_敲开心]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_34.png"
+  },
+  {
+   "code": "[heygirl_茄化]",
+   "url": "https://imgheybox.max-c.com/heybox/emoji/heygirl_31.png"
+  },
+  {
+   "code": "[grandemoji_做个好梦]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/20.png"
+  },
+  {
+   "code": "[grandemoji_呀嘞呀嘞]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/27.png"
+  },
+  {
+   "code": "[grandemoji_awsl]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/28.png"
+  },
+  {
+   "code": "[grandemoji_万能盒娘]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/25.png"
+  },
+  {
+   "code": "[grandemoji_整挺好]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/31.png"
+  },
+  {
+   "code": "[grandemoji_mur化]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/26.png"
+  },
+  {
+   "code": "[grandemoji_摸不着头脑]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/30.png"
+  },
+  {
+   "code": "[grandemoji_盒弹来袭]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/22.png"
+  },
+  {
+   "code": "[grandemoji_交个朋友]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/32.png"
+  },
+  {
+   "code": "[grandemoji_我很可爱]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/18.png"
+  },
+  {
+   "code": "[grandemoji_躺平]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/23.png"
+  },
+  {
+   "code": "[grandemoji_痴]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/17.png"
+  },
+  {
+   "code": "[grandemoji_缩]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/19.png"
+  },
+  {
+   "code": "[grandemoji_啥玩意]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/21.png"
+  },
+  {
+   "code": "[grandemoji_爬]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/24.png"
+  },
+  {
+   "code": "[grandemoji_爬了]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/29.png"
+  },
+  {
+   "code": "[bigemoji_比心]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/1.png"
+  },
+  {
+   "code": "[bigemoji_暗中观察]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/2.png"
+  },
+  {
+   "code": "[bigemoji_滑稽]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/3.png"
+  },
+  {
+   "code": "[bigemoji_？]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/4.png"
+  },
+  {
+   "code": "[bigemoji_开可乐]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/16.png"
+  },
+  {
+   "code": "[bigemoji_喜加一]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/14.png"
+  },
+  {
+   "code": "[bigemoji_哈哈]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/5.png"
+  },
+  {
+   "code": "[bigemoji_厉害]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/7.png"
+  },
+  {
+   "code": "[bigemoji_求带]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/12.png"
+  },
+  {
+   "code": "[bigemoji_羡慕]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/8.png"
+  },
+  {
+   "code": "[bigemoji_吃瓜]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/11.png"
+  },
+  {
+   "code": "[bigemoji_打折]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/13.png"
+  },
+  {
+   "code": "[bigemoji_委屈]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/6.png"
+  },
+  {
+   "code": "[bigemoji_做梦]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/10.png"
+  },
+  {
+   "code": "[bigemoji_风纪委员]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/15.png"
+  },
+  {
+   "code": "[bigemoji_摔]",
+   "url": "https://cdn.max-c.com/stickers/heyboxgirl/9.png"
+  }
+ ]
+}
